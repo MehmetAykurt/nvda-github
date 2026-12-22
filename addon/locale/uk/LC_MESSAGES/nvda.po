@@ -1,0 +1,2972 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-12-22 21:10+0200\n"
+"PO-Revision-Date: 2026-12-22 22:18+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ../../../globalPlugins\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: github/__init__.py:38
+msgid "Open GitHub"
+msgstr "Відкрити GitHub"
+
+#: github/__init__.py:68
+msgid "GitHub settings could not be read. Check the github folder in your NVDA user configuration. Existing settings have not been changed."
+msgstr "Не вдалося прочитати налаштування GitHub. Перевірте папку github у користувацькій конфігурації NVDA. Наявні налаштування не змінено."
+
+#: github/commit_ops.py:160
+#, python-format
+msgid "Commit Details — %s"
+msgstr "Подробиці коміту — %s"
+
+#: github/commit_ops.py:168
+msgid "&Commit information:"
+msgstr "&Інформація про коміт:"
+
+#: github/commit_ops.py:176
+msgid "Commit information"
+msgstr "Інформація про коміт"
+
+#: github/commit_ops.py:180 github/pr_ops.py:455 github/search_ops.py:209
+msgid "&Copy details"
+msgstr "&Копіювати подробиці"
+
+#: github/commit_ops.py:184 github/commit_ops.py:285 github/dialogs.py:385
+#: github/file_ops.py:537 github/file_ops.py:549 github/file_ops.py:561
+#: github/file_ops.py:795 github/file_ops.py:807 github/file_ops.py:819
+#: github/issue_ops.py:835 github/issue_ops.py:1000
+#: github/notification_ops.py:310 github/pr_ops.py:459 github/pr_ops.py:611
+#: github/release_ops.py:442 github/release_ops.py:902 github/search_ops.py:213
+#: github/search_ops.py:346 github/stats_ops.py:294 github/totp_ops.py:161
+#: github/totp_ops.py:203 github/viewer.py:125
+msgid "&Close"
+msgstr "&Закрити"
+
+#: github/commit_ops.py:198
+msgid "Commit:"
+msgstr "Коміт:"
+
+#: github/commit_ops.py:199 github/issue_ops.py:851 github/pr_ops.py:477
+#: github/release_ops.py:461
+msgid "Author:"
+msgstr "Автор:"
+
+#: github/commit_ops.py:199 github/pr_ops.py:477 github/release_ops.py:461
+msgid "Date:"
+msgstr "Дата:"
+
+#: github/commit_ops.py:200
+msgid "Changes:"
+msgstr "Зміни:"
+
+#: github/commit_ops.py:204
+msgid "Changed Files:"
+msgstr "Змінені файли:"
+
+#: github/commit_ops.py:208
+msgid "(No file changes recorded.)"
+msgstr "(Зміни у файлах не зафіксовано.)"
+
+#: github/commit_ops.py:222
+msgid "Commit details copied to clipboard."
+msgstr "Подробиці коміту скопійовано в буфер обміну."
+
+#: github/commit_ops.py:226 github/issue_ops.py:926 github/issue_ops.py:1258
+#: github/pr_ops.py:520 github/release_ops.py:549 github/release_ops.py:572
+#: github/release_ops.py:611 github/release_ops.py:638 github/search_ops.py:246
+#: github/store_ops.py:485 github/viewer.py:160
+msgid "Clipboard could not be opened."
+msgstr "Не вдалося відкрити буфер обміну."
+
+#: github/commit_ops.py:253
+#, python-format
+msgid "Commit History — %s%s"
+msgstr "Історія комітів — %s%s"
+
+#: github/commit_ops.py:267
+msgid "Commits"
+msgstr "Коміти"
+
+#: github/commit_ops.py:268 github/notification_ops.py:70
+msgid "Commit"
+msgstr "Коміт"
+
+#: github/commit_ops.py:269
+msgid "Message"
+msgstr "Повідомлення"
+
+#: github/commit_ops.py:270 github/issue_ops.py:967
+#: github/notification_ops.py:55 github/pr_ops.py:589 github/release_ops.py:872
+msgid "Author"
+msgstr "Автор"
+
+#: github/commit_ops.py:271 github/issue_ops.py:969
+#: github/notification_ops.py:281 github/pr_ops.py:591
+#: github/release_ops.py:871
+msgid "Date"
+msgstr "Дата"
+
+#: github/commit_ops.py:281
+msgid "&Commit details…"
+msgstr "&Подробиці коміту…"
+
+#: github/commit_ops.py:361
+msgid "Loading commits…"
+msgstr "Завантаження комітів…"
+
+#: github/commit_ops.py:391
+#, python-format
+msgid "%s commits listed."
+msgstr "Комітів у списку: %s."
+
+#: github/commit_ops.py:398
+msgid "No commits found."
+msgstr "Комітів не знайдено."
+
+#: github/commit_ops.py:409
+msgid "Could not load commits."
+msgstr "Не вдалося завантажити коміти."
+
+#: github/commit_ops.py:427
+msgid "Loading commit details…"
+msgstr "Завантаження подробиць коміту…"
+
+#: github/commit_ops.py:455
+msgid "Could not load commit details."
+msgstr "Не вдалося завантажити подробиці коміту."
+
+#: github/dialogs.py:90
+msgid "The browser could not be opened. Open this address manually: "
+msgstr "Не вдалося відкрити браузер. Відкрийте цю адресу вручну: "
+
+#: github/dialogs.py:97
+msgid "&Yes"
+msgstr "&Так"
+
+#: github/dialogs.py:97
+msgid "&No"
+msgstr "&Ні"
+
+#: github/dialogs.py:99
+msgid "&OK"
+msgstr "&Гаразд"
+
+#: github/dialogs.py:143 github/dialogs.py:400
+msgid "&Connect account"
+msgstr "&Підключити обліковий запис"
+
+#: github/dialogs.py:144
+msgid "&Remove local connection"
+msgstr "&Видалити локальне підключення"
+
+#: github/dialogs.py:147
+msgid "&Account"
+msgstr "&Обліковий запис"
+
+#: github/dialogs.py:152 github/dialogs.py:194
+msgid "&New repository…"
+msgstr "&Новий репозиторій…"
+
+#: github/dialogs.py:154 github/dialogs.py:196
+msgid "&Search repositories…"
+msgstr "&Пошук репозиторіїв…"
+
+#: github/dialogs.py:157
+msgid "&Refresh repositories"
+msgstr "&Оновити список репозиторіїв"
+
+#: github/dialogs.py:162 github/dialogs.py:180
+msgid "&Download repository (ZIP)…"
+msgstr "&Завантажити репозиторій (ZIP)…"
+
+#: github/dialogs.py:163 github/dialogs.py:181
+msgid "Stat&istics…"
+msgstr "С&татистика…"
+
+#: github/dialogs.py:164 github/dialogs.py:182
+msgid "&Repository settings…"
+msgstr "Налаштуванн&я репозиторію…"
+
+#: github/dialogs.py:165 github/dialogs.py:183 github/repo_ops.py:589
+msgid "&Delete repository…"
+msgstr "&Видалити репозиторій…"
+
+#: github/dialogs.py:166 github/dialogs.py:184
+msgid "&Copy repository address"
+msgstr "&Копіювати адресу репозиторію"
+
+#: github/dialogs.py:167 github/dialogs.py:185
+msgid "&Open repository on GitHub"
+msgstr "Відкрити репозиторій на &GitHub"
+
+#: github/dialogs.py:168 github/dialogs.py:186 github/dialogs.py:245
+msgid "&Submit add-on to NVDA Store…"
+msgstr "Надіслати &додаток до магазину NVDA…"
+
+#: github/dialogs.py:178 github/dialogs.py:203
+msgid "&Go to branch"
+msgstr "Перейти до &гілки"
+
+#: github/dialogs.py:179 github/dialogs.py:221
+msgid "&Go to contents"
+msgstr "Перейти до в&місту"
+
+#: github/dialogs.py:198
+msgid "&Repository"
+msgstr "&Репозиторій"
+
+#: github/dialogs.py:204 github/dialogs.py:778
+msgid "&New branch…"
+msgstr "&Нова гілка…"
+
+#: github/dialogs.py:205 github/dialogs.py:781
+msgid "&Delete current branch…"
+msgstr "&Видалити поточну гілку…"
+
+#: github/dialogs.py:213 github/dialogs.py:784
+msgid "&Refresh branches"
+msgstr "&Оновити список гілок"
+
+#: github/dialogs.py:216
+msgid "&Branch"
+msgstr "&Гілка"
+
+#: github/dialogs.py:222 github/dialogs.py:1721
+msgid "&New file…"
+msgstr "&Новий файл…"
+
+#: github/dialogs.py:223 github/dialogs.py:1723
+msgid "&Upload file(s) from computer…"
+msgstr "&Вивантажити файл або файли з комп’ютера…"
+
+#: github/dialogs.py:224 github/dialogs.py:1725
+msgid "Upload &folder from computer…"
+msgstr "Вивантажити &папку з комп’ютера…"
+
+#: github/dialogs.py:225 github/dialogs.py:1715 github/viewer.py:117
+msgid "&Edit file…"
+msgstr "&Редагувати файл…"
+
+#: github/dialogs.py:226 github/dialogs.py:1728
+msgid "&Rename or move…"
+msgstr "Пере&йменувати або перемістити…"
+
+#: github/dialogs.py:227 github/dialogs.py:1730
+msgid "&Copy file or folder…"
+msgstr "&Копіювати файл або папку…"
+
+#: github/dialogs.py:228
+msgid "&Refresh contents"
+msgstr "&Оновити вміст"
+
+#: github/dialogs.py:235
+msgid "&File"
+msgstr "&Файл"
+
+#: github/dialogs.py:240 github/search_ops.py:326 github/search_ops.py:590
+msgid "&Issues…"
+msgstr "&Завдання…"
+
+#: github/dialogs.py:241 github/issue_ops.py:996 github/issue_ops.py:1227
+#: github/search_ops.py:330 github/search_ops.py:591
+msgid "&New issue…"
+msgstr "Но&ве завдання…"
+
+#: github/dialogs.py:242
+msgid "&Pull requests…"
+msgstr "Запити на о&б’єднання…"
+
+#: github/dialogs.py:243
+msgid "&Releases…"
+msgstr "Ви&пуски…"
+
+#: github/dialogs.py:244 github/release_ops.py:898
+msgid "&New release…"
+msgstr "Новий в&ипуск…"
+
+#: github/dialogs.py:246
+msgid "&Commit history…"
+msgstr "&Історія комітів…"
+
+#: github/dialogs.py:254
+msgid "&Notifications…"
+msgstr "&Сповіщення…"
+
+#: github/dialogs.py:256
+msgid "&Explore GitHub repositories…"
+msgstr "&Огляд репозиторіїв GitHub…"
+
+#: github/dialogs.py:258
+msgid "&Authenticator…"
+msgstr "&Автентифікатор…"
+
+#: github/dialogs.py:260
+msgid "&Tools"
+msgstr "&Інструменти"
+
+#: github/dialogs.py:328
+msgid "Search &repositories:"
+msgstr "Пошук &репозиторіїв:"
+
+#: github/dialogs.py:330
+msgid "Search repositories"
+msgstr "Пошук репозиторіїв"
+
+#: github/dialogs.py:334 github/dialogs.py:339 github/dialogs.py:343
+msgid "Repositories"
+msgstr "Репозиторії"
+
+#: github/dialogs.py:353
+msgid "&Branch:"
+msgstr "&Гілка:"
+
+#: github/dialogs.py:356
+msgid "Branch"
+msgstr "Гілка"
+
+#: github/dialogs.py:364 github/dialogs.py:367 github/dialogs.py:861
+#: github/dialogs.py:862
+msgid "Contents"
+msgstr "Вміст"
+
+#: github/dialogs.py:368
+msgid "Name"
+msgstr "Назва"
+
+#: github/dialogs.py:369 github/notification_ops.py:278
+msgid "Type"
+msgstr "Тип"
+
+#: github/dialogs.py:381
+msgid "&Menu"
+msgstr "&Меню"
+
+#: github/dialogs.py:400
+msgid "&Reconnect account"
+msgstr "&Повторно підключити обліковий запис"
+
+#: github/dialogs.py:403
+#, python-format
+msgid "Connected account: %s"
+msgstr "Підключений обліковий запис: %s"
+
+#: github/dialogs.py:403
+#, python-format
+msgid "Saved account: %s"
+msgstr "Збережений обліковий запис: %s"
+
+#: github/dialogs.py:407 github/dialogs.py:539 github/dialogs.py:668
+#: github/dialogs.py:1532
+msgid "No account is connected."
+msgstr "Жоден обліковий запис не підключено."
+
+#: github/dialogs.py:460
+msgid "No GitHub account has been added. Would you like to add an account now?"
+msgstr "Жодного облікового запису GitHub не додано. Бажаєте додати обліковий запис зараз?"
+
+#: github/dialogs.py:520 github/dialogs.py:541 github/dialogs.py:670
+msgid "Loading repositories…"
+msgstr "Завантаження репозиторіїв…"
+
+#: github/dialogs.py:529
+msgid "The previously loaded list is still shown."
+msgstr "Досі показано попередньо завантажений список."
+
+#: github/dialogs.py:554
+msgid "Search cleared."
+msgstr "Пошук очищено."
+
+#: github/dialogs.py:585
+#, python-format
+msgid "My Repositories (%d)"
+msgstr "Мої репозиторії (%d)"
+
+#: github/dialogs.py:586
+#, python-format
+msgid "Forked Repositories (%d)"
+msgstr "Форки репозиторіїв (%d)"
+
+#: github/dialogs.py:587
+#, python-format
+msgid "Starred Repositories (%d)"
+msgstr "Позначені зіркою репозиторії (%d)"
+
+#: github/dialogs.py:631 github/search_ops.py:466
+#, python-format
+msgid "%s repositories found."
+msgstr "Знайдено репозиторіїв: %s."
+
+#: github/dialogs.py:633 github/search_ops.py:473
+#, python-format
+msgid "No repositories match '%s'."
+msgstr "Немає репозиторіїв, що відповідають запиту «%s»."
+
+#: github/dialogs.py:635
+#, python-format
+msgid "%s repositories listed."
+msgstr "Репозиторіїв у списку: %s."
+
+#: github/dialogs.py:635
+msgid "No repositories are visible with the current account permissions."
+msgstr "З поточними дозволами облікового запису немає доступних репозиторіїв."
+
+#: github/dialogs.py:672 github/dialogs.py:714 github/search_ops.py:509
+#: github/search_ops.py:522
+msgid "No repository selected."
+msgstr "Не вибрано репозиторій."
+
+#: github/dialogs.py:674 github/dialogs.py:842
+msgid "No branches found."
+msgstr "Гілок не знайдено."
+
+#: github/dialogs.py:684 github/dialogs.py:714 github/dialogs.py:1307
+#: github/pr_ops.py:925 github/pr_ops.py:926
+msgid "Loading branches…"
+msgstr "Завантаження гілок…"
+
+#: github/dialogs.py:802 github/dialogs.py:804
+#, python-format
+msgid "Branch switched: %s"
+msgstr "Перемкнуто на гілку: %s"
+
+#: github/dialogs.py:832 github/dialogs.py:874 github/dialogs.py:897
+#, python-format
+msgid "Contents: %s"
+msgstr "Вміст: %s"
+
+#: github/dialogs.py:888
+#, python-format
+msgid "Loading contents: %s"
+msgstr "Завантаження вмісту: %s"
+
+#: github/dialogs.py:900
+msgid "Folder"
+msgstr "Папка"
+
+#: github/dialogs.py:900 github/release_ops.py:577
+msgid "File"
+msgstr "Файл"
+
+#: github/dialogs.py:900
+msgid "Symbolic link"
+msgstr "Символічне посилання"
+
+#: github/dialogs.py:900
+msgid "Submodule"
+msgstr "Підмодуль"
+
+#: github/dialogs.py:914
+#, python-format
+msgid "%s items listed."
+msgstr "Елементів у списку: %s."
+
+#: github/dialogs.py:914
+msgid "This folder is empty."
+msgstr "Ця папка порожня."
+
+#: github/dialogs.py:992
+msgid "You are already at the repository root."
+msgstr "Ви вже в корені репозиторію."
+
+#: github/dialogs.py:998 github/dialogs.py:1588 github/dialogs.py:1648
+#: github/dialogs.py:1767 github/dialogs.py:1824 github/dialogs.py:1893
+#: github/dialogs.py:1965 github/dialogs.py:2118 github/dialogs.py:2246
+#: github/dialogs.py:2302
+msgid "Please wait until folder contents finish loading."
+msgstr "Дочекайтеся завершення завантаження вмісту папки."
+
+#: github/dialogs.py:1008 github/dialogs.py:1595 github/dialogs.py:1654
+msgid "Submodules cannot be viewed or downloaded directly as files."
+msgstr "Підмодулі не можна безпосередньо переглядати чи завантажувати як файли."
+
+#: github/dialogs.py:1110 github/dialogs.py:1221 github/dialogs.py:1301
+#: github/dialogs.py:1353 github/dialogs.py:1427 github/dialogs.py:1486
+#: github/dialogs.py:1770 github/dialogs.py:1827 github/dialogs.py:1896
+#: github/dialogs.py:1968 github/dialogs.py:2121 github/dialogs.py:2249
+#: github/dialogs.py:2305
+msgid "Another repository modification is already in progress. Please wait."
+msgstr "Уже виконується інша операція зі зміни репозиторію. Зачекайте."
+
+#: github/dialogs.py:1128
+#, python-format
+msgid "Creating repository: %s…"
+msgstr "Створення репозиторію: %s…"
+
+#: github/dialogs.py:1133
+#, python-format
+msgid "Repository created successfully: %s"
+msgstr "Репозиторій успішно створено: %s"
+
+#: github/dialogs.py:1184 github/issue_ops.py:1392 github/search_ops.py:546
+msgid "Creating issue…"
+msgstr "Створення завдання…"
+
+#: github/dialogs.py:1192 github/issue_ops.py:1401 github/search_ops.py:561
+msgid "Issue created successfully."
+msgstr "Завдання успішно створено."
+
+#: github/dialogs.py:1202 github/issue_ops.py:1411 github/search_ops.py:573
+msgid "Failed to create issue."
+msgstr "Не вдалося створити завдання."
+
+#: github/dialogs.py:1242 github/release_ops.py:1165
+#, python-format
+msgid "Publishing release: %s…"
+msgstr "Публікація випуску: %s…"
+
+#: github/dialogs.py:1259 github/release_ops.py:1182
+msgid "Release published successfully."
+msgstr "Випуск успішно опубліковано."
+
+#: github/dialogs.py:1270 github/release_ops.py:1199
+msgid "Failed to publish release."
+msgstr "Не вдалося опублікувати випуск."
+
+#: github/dialogs.py:1326
+#, python-format
+msgid "Creating branch: %s…"
+msgstr "Створення гілки: %s…"
+
+#: github/dialogs.py:1330
+#, python-format
+msgid "Branch created successfully: %s"
+msgstr "Гілку успішно створено: %s"
+
+#: github/dialogs.py:1359
+msgid "No branch selected."
+msgstr "Не вибрано гілку."
+
+#: github/dialogs.py:1364
+#, python-format
+msgid "The default branch '%s' cannot be deleted."
+msgstr "Не можна видалити початкову гілку «%s»."
+
+#: github/dialogs.py:1370
+#, python-format
+msgid "Are you sure you want to delete branch '%s' from repository '%s'?"
+msgstr "Ви справді бажаєте видалити гілку «%s» з репозиторію «%s»?"
+
+#: github/dialogs.py:1378
+#, python-format
+msgid "Deleting branch: %s…"
+msgstr "Видалення гілки: %s…"
+
+#: github/dialogs.py:1382
+#, python-format
+msgid "Branch deleted successfully: %s"
+msgstr "Гілку успішно видалено: %s"
+
+#: github/dialogs.py:1451
+msgid "Updating repository settings…"
+msgstr "Оновлення налаштувань репозиторію…"
+
+#: github/dialogs.py:1455
+msgid "Repository settings updated successfully."
+msgstr "Налаштування репозиторію успішно оновлено."
+
+#: github/dialogs.py:1507
+#, python-format
+msgid "Deleting repository: %s…"
+msgstr "Видалення репозиторію: %s…"
+
+#: github/dialogs.py:1511
+#, python-format
+msgid "Repository deleted successfully: %s"
+msgstr "Репозиторій успішно видалено: %s"
+
+#: github/dialogs.py:1550
+msgid "Save repository as ZIP"
+msgstr "Зберегти репозиторій як ZIP"
+
+#: github/dialogs.py:1552 github/dialogs.py:1601
+msgid "ZIP files (*.zip)|*.zip|All files (*.*)|*.*"
+msgstr "Файли ZIP (*.zip)|*.zip|Усі файли (*.*)|*.*"
+
+#: github/dialogs.py:1561
+#, python-format
+msgid "Downloading repository: %s…"
+msgstr "Завантаження репозиторію: %s…"
+
+#: github/dialogs.py:1565
+#, python-format
+msgid "Repository successfully saved: %s"
+msgstr "Репозиторій успішно збережено: %s"
+
+#: github/dialogs.py:1602
+msgid "Save folder as ZIP"
+msgstr "Зберегти папку як ZIP"
+
+#: github/dialogs.py:1603
+#, python-format
+msgid "Packaging and downloading folder %s…"
+msgstr "Архівування та завантаження папки %s…"
+
+#: github/dialogs.py:1604
+#, python-format
+msgid "Folder successfully saved: %s"
+msgstr "Папку успішно збережено: %s"
+
+#: github/dialogs.py:1607 github/dialogs.py:1835
+msgid "All files (*.*)|*.*"
+msgstr "Усі файли (*.*)|*.*"
+
+#: github/dialogs.py:1608 github/release_ops.py:660
+msgid "Save file"
+msgstr "Зберегти файл"
+
+#: github/dialogs.py:1609
+#, python-format
+msgid "Downloading file %s…"
+msgstr "Завантаження файлу %s…"
+
+#: github/dialogs.py:1610
+#, python-format
+msgid "File successfully saved: %s"
+msgstr "Файл успішно збережено: %s"
+
+#: github/dialogs.py:1660
+#, python-format
+msgid "'%s' is too large to display directly (over 5 MB). Would you like to download it instead?"
+msgstr "Файл «%s» завеликий для безпосереднього перегляду (понад 5 МБ). Бажаєте натомість завантажити його?"
+
+#: github/dialogs.py:1667 github/dialogs.py:2369
+#, python-format
+msgid "Loading file content: %s…"
+msgstr "Завантаження вмісту файлу: %s…"
+
+#: github/dialogs.py:1673
+#, python-format
+msgid "'%s' is a binary file and cannot be viewed as text. Would you like to download it?"
+msgstr "«%s» — двійковий файл, його не можна переглянути як текст. Бажаєте завантажити його?"
+
+#: github/dialogs.py:1707
+msgid "&Open folder"
+msgstr "&Відкрити папку"
+
+#: github/dialogs.py:1709
+msgid "&Download folder as ZIP…"
+msgstr "&Завантажити папку як ZIP…"
+
+#: github/dialogs.py:1713
+msgid "&View file"
+msgstr "&Переглянути файл"
+
+#: github/dialogs.py:1717 github/release_ops.py:423 github/release_ops.py:517
+msgid "&Download file…"
+msgstr "Завантажити &файл…"
+
+#: github/dialogs.py:1733
+msgid "&Delete file…"
+msgstr "В&идалити файл…"
+
+#: github/dialogs.py:1738
+msgid "&Copy item path"
+msgstr "&Копіювати шлях елемента"
+
+#: github/dialogs.py:1759
+#, python-format
+msgid "Path copied: %s"
+msgstr "Шлях скопійовано: %s"
+
+#: github/dialogs.py:1761
+msgid "The path could not be copied."
+msgstr "Не вдалося скопіювати шлях."
+
+#: github/dialogs.py:1798
+#, python-format
+msgid "Creating file: %s…"
+msgstr "Створення файлу: %s…"
+
+#: github/dialogs.py:1802
+#, python-format
+msgid "File created successfully: %s"
+msgstr "Файл успішно створено: %s"
+
+#: github/dialogs.py:1834
+msgid "Select file(s) to upload"
+msgstr "Виберіть файли для вивантаження"
+
+#: github/dialogs.py:1848 github/dialogs.py:1924
+#, python-format
+msgid "File '%s' exceeds 50 MB limit."
+msgstr "Розмір файлу «%s» перевищує обмеження у 50 МБ."
+
+#: github/dialogs.py:1851
+msgid "Could not read local file."
+msgstr "Не вдалося прочитати локальний файл."
+
+#: github/dialogs.py:1903
+msgid "Select folder to upload"
+msgstr "Виберіть папку для вивантаження"
+
+#: github/dialogs.py:1931
+msgid "The selected folder contains no files."
+msgstr "Вибрана папка не містить файлів."
+
+#: github/dialogs.py:1973
+msgid "Please select a file or folder to rename or move."
+msgstr "Виберіть файл або папку для перейменування чи переміщення."
+
+#: github/dialogs.py:1976
+msgid "Only files and folders can be renamed or moved."
+msgstr "Перейменувати або перемістити можна лише файли й папки."
+
+#: github/dialogs.py:2001
+#, python-format
+msgid "Renaming / moving file: %s…"
+msgstr "Перейменування або переміщення файлу: %s…"
+
+#: github/dialogs.py:2004 github/dialogs.py:2157
+#, python-format
+msgid "Fetching file content: %s…"
+msgstr "Отримання вмісту файлу: %s…"
+
+#: github/dialogs.py:2015
+#, python-format
+msgid "Creating file at new path: %s…"
+msgstr "Створення файлу за новим шляхом: %s…"
+
+#: github/dialogs.py:2025
+#, python-format
+msgid "Removing file from old path: %s…"
+msgstr "Видалення файлу за старим шляхом: %s…"
+
+#: github/dialogs.py:2041
+#, python-format
+msgid "File moved successfully: %s -> %s"
+msgstr "Файл успішно переміщено: %s -> %s"
+
+#: github/dialogs.py:2050
+#, python-format
+msgid "Renaming / moving folder: %s…"
+msgstr "Перейменування або переміщення папки: %s…"
+
+#: github/dialogs.py:2053 github/dialogs.py:2190
+#, python-format
+msgid "Scanning folder contents: %s…"
+msgstr "Сканування вмісту папки: %s…"
+
+#: github/dialogs.py:2081
+#, python-format
+msgid "Moving file (%d of %d): %s…"
+msgstr "Переміщення файлу (%d з %d): %s…"
+
+#: github/dialogs.py:2105
+#, python-format
+msgid "Folder moved successfully: %s -> %s (%d files)"
+msgstr "Папку успішно переміщено: %s -> %s (файлів: %d)"
+
+#: github/dialogs.py:2126
+msgid "Please select a file or folder to copy."
+msgstr "Виберіть файл або папку для копіювання."
+
+#: github/dialogs.py:2129
+msgid "Only files and folders can be copied."
+msgstr "Копіювати можна лише файли й папки."
+
+#: github/dialogs.py:2154
+#, python-format
+msgid "Copying file: %s…"
+msgstr "Копіювання файлу: %s…"
+
+#: github/dialogs.py:2164
+#, python-format
+msgid "Creating copy at: %s…"
+msgstr "Створення копії за шляхом: %s…"
+
+#: github/dialogs.py:2178
+#, python-format
+msgid "File copied successfully: %s -> %s"
+msgstr "Файл успішно скопійовано: %s -> %s"
+
+#: github/dialogs.py:2187
+#, python-format
+msgid "Copying folder: %s…"
+msgstr "Копіювання папки: %s…"
+
+#: github/dialogs.py:2218
+#, python-format
+msgid "Copying file (%d of %d): %s…"
+msgstr "Копіювання файлу (%d з %d): %s…"
+
+#: github/dialogs.py:2233
+#, python-format
+msgid "Folder copied successfully: %s -> %s (%d files)"
+msgstr "Папку успішно скопійовано: %s -> %s (файлів: %d)"
+
+#: github/dialogs.py:2256
+msgid "Only files can be deleted in this step."
+msgstr "На цьому етапі можна видаляти лише файли."
+
+#: github/dialogs.py:2276
+#, python-format
+msgid "Deleting file: %s…"
+msgstr "Видалення файлу: %s…"
+
+#: github/dialogs.py:2289
+#, python-format
+msgid "File deleted successfully: %s"
+msgstr "Файл успішно видалено: %s"
+
+#: github/dialogs.py:2312
+msgid "Please select a file to edit."
+msgstr "Виберіть файл для редагування."
+
+#: github/dialogs.py:2318 github/errors.py:24
+msgid "This file is too large to display directly (limit is 5 MB). You can download it instead."
+msgstr "Цей файл завеликий для безпосереднього перегляду (обмеження — 5 МБ). Натомість його можна завантажити."
+
+#: github/dialogs.py:2342
+#, python-format
+msgid "Saving file: %s…"
+msgstr "Збереження файлу: %s…"
+
+#: github/dialogs.py:2352
+#, python-format
+msgid "File updated successfully: %s"
+msgstr "Файл успішно оновлено: %s"
+
+#: github/dialogs.py:2374
+#, python-format
+msgid "'%s' is a binary file and cannot be edited as text."
+msgstr "«%s» — двійковий файл, його не можна редагувати як текст."
+
+#: github/dialogs.py:2397
+msgid "Repository address copied."
+msgstr "Адресу репозиторію скопійовано."
+
+#: github/dialogs.py:2399
+msgid "The repository address could not be copied."
+msgstr "Не вдалося скопіювати адресу репозиторію."
+
+#: github/dialogs.py:2405
+msgid "Remove this account and its saved key from this computer? This does not delete the GitHub account or revoke the application's authorization on GitHub."
+msgstr "Видалити підключення до цього облікового запису та збережений ключ із цього комп’ютера? Це не видалить обліковий запис GitHub і не скасує авторизацію програми на GitHub."
+
+#: github/dialogs.py:2420
+msgid "The local account connection was removed."
+msgstr "Локальне підключення облікового запису видалено."
+
+#: github/dialogs.py:2456
+msgid "Connect GitHub account"
+msgstr "Підключення облікового запису GitHub"
+
+#: github/dialogs.py:2468
+msgid "Your password stays on GitHub. You will authorize repository access on GitHub's official verification page using a one-time device code."
+msgstr "Ваш пароль залишається на GitHub. Ви надасте доступ до репозиторіїв на офіційній сторінці перевірки GitHub за допомогою одноразового коду пристрою."
+
+#: github/dialogs.py:2474
+msgid "One-time setup: register this add-on as an OAuth application on GitHub and enable Device Flow. Enter its public Client ID below, not a client secret or access token."
+msgstr "Одноразове налаштування: зареєструйте цей додаток як програму OAuth на GitHub та увімкніть Device Flow. Введіть нижче його публічний ідентифікатор клієнта (Client ID), а не секрет клієнта чи токен доступу."
+
+#: github/dialogs.py:2478
+msgid "Open application &registration page"
+msgstr "Відкрити сторінку &реєстрації програми"
+
+#: github/dialogs.py:2481 github/dialogs.py:2483
+msgid "Client ID (public application identifier)"
+msgstr "Client ID (публічний ідентифікатор програми)"
+
+#: github/dialogs.py:2485
+msgid "&Start connection"
+msgstr "&Почати підключення"
+
+#: github/dialogs.py:2488 github/dialogs.py:2490 github/totp_ops.py:183
+msgid "Verification code"
+msgstr "Код підтвердження"
+
+#: github/dialogs.py:2493
+msgid "&Copy code"
+msgstr "&Копіювати код"
+
+#: github/dialogs.py:2494
+msgid "&Open GitHub approval page"
+msgstr "&Відкрити сторінку підтвердження GitHub"
+
+#: github/dialogs.py:2501 github/dialogs.py:2503
+msgid "Connection status"
+msgstr "Стан підключення"
+
+#: github/dialogs.py:2502
+msgid "Ready to connect."
+msgstr "Готово до підключення."
+
+#: github/dialogs.py:2505 github/file_ops.py:303 github/file_ops.py:419
+#: github/file_ops.py:653 github/file_ops.py:875 github/file_ops.py:951
+#: github/file_ops.py:1093 github/issue_ops.py:481 github/issue_ops.py:670
+#: github/pr_ops.py:366 github/release_ops.py:334 github/release_ops.py:781
+#: github/repo_ops.py:210 github/repo_ops.py:501 github/repo_ops.py:601
+#: github/repo_ops.py:676 github/store_ops.py:338 github/viewer.py:215
+msgid "&Cancel"
+msgstr "&Скасувати"
+
+#: github/dialogs.py:2524
+msgid "Enter the public Client ID from the GitHub application registration. Do not enter a client secret or access token."
+msgstr "Введіть публічний Client ID, отриманий під час реєстрації програми на GitHub. Не вводьте секрет клієнта чи токен доступу."
+
+#: github/dialogs.py:2538
+msgid "Requesting a verification code from GitHub…"
+msgstr "Запит коду підтвердження у GitHub…"
+
+#: github/dialogs.py:2547
+#, python-format
+msgid "Copy the code and enter it on the GitHub approval page. Waiting for your approval. The code is valid for %s minutes."
+msgstr "Скопіюйте код і введіть його на сторінці підтвердження GitHub. Очікування вашого підтвердження. Код дійсний протягом %s хв."
+
+#: github/dialogs.py:2577
+msgid "Verification code copied."
+msgstr "Код підтвердження скопійовано."
+
+#: github/dialogs.py:2579
+msgid "The code could not be copied. Select the verification code field and press Control+C."
+msgstr "Не вдалося скопіювати код. Виберіть поле коду підтвердження та натисніть Control+C."
+
+#: github/errors.py:17
+msgid "Windows could not read or save the account key. No key will be saved in a plain text file."
+msgstr "Windows не вдалося прочитати або зберегти ключ облікового запису. Ключ не буде збережено у звичайному текстовому файлі."
+
+#: github/errors.py:19
+msgid "GitHub settings could not be saved or read. Check access to the github configuration folder."
+msgstr "Не вдалося зберегти або прочитати налаштування GitHub. Перевірте доступ до папки конфігурації github."
+
+#: github/errors.py:21
+msgid "The repository or folder was not found, or your account does not have access."
+msgstr "Репозиторій або папку не знайдено, або ваш обліковий запис не має до них доступу."
+
+#: github/errors.py:22
+msgid "This item is not a folder. Refresh its parent folder."
+msgstr "Цей елемент не є папкою. Оновіть батьківську папку."
+
+#: github/errors.py:23
+msgid "This folder reaches GitHub's 1,000-item listing limit. A complete listing is not supported in this step."
+msgstr "Вміст цієї папки сягає обмеження GitHub у 1000 елементів у списку. На цьому етапі показ повного списку не підтримується."
+
+#: github/errors.py:25
+msgid "This file is too large to upload through the Contents API (limit is 50 MB)."
+msgstr "Цей файл завеликий для вивантаження через Contents API (обмеження — 50 МБ)."
+
+#: github/errors.py:26
+msgid "Release was created on GitHub, but uploading the package file failed."
+msgstr "Випуск створено на GitHub, але не вдалося вивантажити файл пакета."
+
+#: github/errors.py:27 github/file_ops.py:325
+msgid "A file with this name already exists or has been modified on GitHub."
+msgstr "Файл із такою назвою вже існує або його було змінено на GitHub."
+
+#: github/errors.py:28
+msgid "A branch with this name already exists or the branch name is invalid."
+msgstr "Гілка з такою назвою вже існує або назва гілки недійсна."
+
+#: github/errors.py:29
+msgid "A pull request may already exist between these branches, or there are no changes to merge."
+msgstr "Можливо, між цими гілками вже існує запит на об’єднання або немає змін для об’єднання."
+
+#: github/errors.py:30
+msgid "This pull request cannot be merged. It may have conflicts or require approval."
+msgstr "Не можна об’єднати зміни з цього запиту. Можливо, є конфлікти або потрібне підтвердження."
+
+#: github/errors.py:31
+msgid "This pull request cannot be merged due to merge conflicts."
+msgstr "Не можна об’єднати зміни з цього запиту через конфлікти об’єднання."
+
+#: github/errors.py:32
+msgid "A release with this tag already exists or the version tag is invalid."
+msgstr "Випуск із таким тегом уже існує або тег версії недійсний."
+
+#: github/errors.py:33
+msgid "This repository is empty."
+msgstr "Цей репозиторій порожній."
+
+#: github/errors.py:34
+msgid "Authorization on GitHub failed. Start the connection again."
+msgstr "Не вдалося авторизуватися на GitHub. Почніть підключення знову."
+
+#: github/errors.py:35
+msgid "Your account does not have permission for this operation. Reconnecting with the required permissions may be required."
+msgstr "Ваш обліковий запис не має дозволу на цю операцію. Можливо, доведеться повторно підключитися з потрібними дозволами."
+
+#: github/errors.py:36
+msgid "The search query is invalid. Check the search keywords and try again."
+msgstr "Недійсний пошуковий запит. Перевірте ключові слова пошуку та спробуйте ще раз."
+
+#: github/errors.py:37
+msgid "A repository with this name already exists, or the name contains invalid characters."
+msgstr "Репозиторій із такою назвою вже існує або назва містить недопустимі символи."
+
+#: github/errors.py:38 github/repo_ops.py:227
+msgid "The repository name is invalid."
+msgstr "Недійсна назва репозиторію."
+
+#: github/errors.py:39
+msgid "Could not reach GitHub. Check your internet connection and try again."
+msgstr "Не вдалося з’єднатися з GitHub. Перевірте підключення до інтернету та спробуйте ще раз."
+
+#: github/errors.py:40
+msgid "GitHub temporarily limited this request. Wait a while and try again."
+msgstr "GitHub тимчасово обмежив виконання цього запиту. Трохи зачекайте та спробуйте ще раз."
+
+#: github/errors.py:41
+msgid "GitHub could not complete the request. Try again later."
+msgstr "Не вдалося виконати запит до GitHub. Спробуйте ще раз пізніше."
+
+#: github/errors.py:42
+msgid "GitHub returned an unexpected response. The operation could not be completed."
+msgstr "GitHub повернув неочікувану відповідь. Не вдалося завершити операцію."
+
+#: github/errors.py:43
+msgid "The verification code expired. Start the connection again for a new code."
+msgstr "Термін дії коду підтвердження минув. Почніть підключення знову, щоб отримати новий код."
+
+#: github/errors.py:44
+msgid "The connection was declined on GitHub. You can try again."
+msgstr "Підключення відхилено на GitHub. Можете спробувати ще раз."
+
+#: github/errors.py:45
+msgid "Connection cancelled."
+msgstr "Підключення скасовано."
+
+#: github/errors.py:46
+msgid "Enable Device Flow in the GitHub application's settings before connecting."
+msgstr "Перед підключенням увімкніть Device Flow у налаштуваннях програми на GitHub."
+
+#: github/errors.py:47
+msgid "GitHub did not recognize the application ID. Check the Client ID and try again."
+msgstr "GitHub не розпізнав ідентифікатор програми. Перевірте Client ID та спробуйте ще раз."
+
+#: github/errors.py:48
+msgid "The saved session is no longer valid. Connect your account again."
+msgstr "Збережений сеанс більше не дійсний. Повторно підключіть обліковий запис."
+
+#: github/errors.py:49
+msgid "The saved session is missing or expired. Connect your account again."
+msgstr "Збережений сеанс відсутній або термін його дії минув. Повторно підключіть обліковий запис."
+
+#: github/errors.py:50
+msgid "The session could not be renewed. Connect your account again."
+msgstr "Не вдалося поновити сеанс. Повторно підключіть обліковий запис."
+
+#: github/errors.py:51
+msgid "The saved session belongs to a different account. Remove the local connection and sign in again."
+msgstr "Збережений сеанс належить іншому обліковому запису. Видаліть локальне підключення та увійдіть знову."
+
+#: github/errors.py:53
+msgid "The connection could not be completed. Try again."
+msgstr "Не вдалося завершити підключення. Спробуйте ще раз."
+
+#: github/file_ops.py:150 github/viewer.py:204
+#, python-format
+msgid "Update %s"
+msgstr "Оновити %s"
+
+#: github/file_ops.py:194 github/file_ops.py:866 github/file_ops.py:884
+#, python-format
+msgid "Delete %s"
+msgstr "Видалити %s"
+
+#: github/file_ops.py:263
+#, python-format
+msgid "Create new file — %s"
+msgstr "Створити новий файл — %s"
+
+#: github/file_ops.py:276
+msgid "&File name:"
+msgstr "&Назва файлу:"
+
+#: github/file_ops.py:279 github/release_ops.py:402
+msgid "File name"
+msgstr "Назва файлу"
+
+#: github/file_ops.py:283 github/file_ops.py:398 github/file_ops.py:632
+#: github/file_ops.py:864 github/file_ops.py:936 github/file_ops.py:1078
+#: github/viewer.py:201
+msgid "&Commit message:"
+msgstr "&Повідомлення коміту:"
+
+#: github/file_ops.py:285
+msgid "Create new file"
+msgstr "Створити новий файл"
+
+#: github/file_ops.py:286 github/file_ops.py:401 github/file_ops.py:635
+#: github/file_ops.py:867 github/file_ops.py:940 github/file_ops.py:1082
+#: github/viewer.py:206
+msgid "Commit message"
+msgstr "Повідомлення коміту"
+
+#: github/file_ops.py:290
+msgid "&File content:"
+msgstr "&Вміст файлу:"
+
+#: github/file_ops.py:293 github/viewer.py:111 github/viewer.py:198
+msgid "File content"
+msgstr "Вміст файлу"
+
+#: github/file_ops.py:298 github/totp_ops.py:159 github/viewer.py:210
+msgid "&Save"
+msgstr "&Зберегти"
+
+#: github/file_ops.py:316
+msgid "Please enter a file name."
+msgstr "Введіть назву файлу."
+
+#: github/file_ops.py:316 github/file_ops.py:320 github/file_ops.py:326
+#: github/file_ops.py:987 github/file_ops.py:993 github/file_ops.py:1002
+#: github/file_ops.py:1016 github/file_ops.py:1125 github/file_ops.py:1131
+#: github/file_ops.py:1140 github/file_ops.py:1154 github/issue_ops.py:565
+#: github/issue_ops.py:584 github/issue_ops.py:625 github/issue_ops.py:709
+#: github/issue_ops.py:728 github/issue_ops.py:769 github/pr_ops.py:379
+#: github/pr_ops.py:385 github/release_ops.py:347 github/release_ops.py:807
+#: github/release_ops.py:813 github/repo_ops.py:223 github/repo_ops.py:227
+#: github/repo_ops.py:233 github/repo_ops.py:514 github/repo_ops.py:520
+#: github/repo_ops.py:527 github/store_ops.py:406 github/store_ops.py:426
+#: github/viewer.py:239
+msgid "Error"
+msgstr "Помилка"
+
+#: github/file_ops.py:320
+msgid "File name cannot contain slashes."
+msgstr "Назва файлу не може містити похилих рисок."
+
+#: github/file_ops.py:337
+#, python-format
+msgid "Create %s"
+msgstr "Створити %s"
+
+#: github/file_ops.py:378
+#, python-format
+msgid "Upload files — %s"
+msgstr "Вивантаження файлів — %s"
+
+#: github/file_ops.py:379
+#, python-format
+msgid "Uploading %d files to folder: /%s"
+msgstr "Вивантаження файлів (%d) у папку: /%s"
+
+#: github/file_ops.py:380 github/file_ops.py:431
+#, python-format
+msgid "Upload %d files"
+msgstr "Вивантажити файли (%d)"
+
+#: github/file_ops.py:382
+#, python-format
+msgid "Upload file — %s"
+msgstr "Вивантаження файлу — %s"
+
+#: github/file_ops.py:383
+#, python-format
+msgid "Uploading '%s' to folder: /%s"
+msgstr "Вивантаження «%s» у папку: /%s"
+
+#: github/file_ops.py:384 github/file_ops.py:433
+#, python-format
+msgid "Upload %s"
+msgstr "Вивантажити %s"
+
+#: github/file_ops.py:405 github/file_ops.py:639
+msgid "Upload status"
+msgstr "Стан вивантаження"
+
+#: github/file_ops.py:409 github/file_ops.py:643
+msgid "Upload progress"
+msgstr "Перебіг вивантаження"
+
+#: github/file_ops.py:414 github/file_ops.py:648
+msgid "&Upload"
+msgstr "&Вивантажити"
+
+#: github/file_ops.py:448 github/file_ops.py:679
+msgid "Uploading files…"
+msgstr "Вивантаження файлів…"
+
+#: github/file_ops.py:470
+#, python-format
+msgid "Uploading file (%d of %d): %s…"
+msgstr "Вивантаження файлу (%d з %d): %s…"
+
+#: github/file_ops.py:472
+#, python-format
+msgid "Uploading file: %s…"
+msgstr "Вивантаження файлу: %s…"
+
+#: github/file_ops.py:521
+#, python-format
+msgid "No changes detected. All %d selected files are already up to date on GitHub."
+msgstr "Змін не виявлено. Усі вибрані файли (%d) вже актуальні на GitHub."
+
+#: github/file_ops.py:523
+#, python-format
+msgid "No changes detected. File '%s' is already up to date on GitHub."
+msgstr "Змін не виявлено. Файл «%s» уже актуальний на GitHub."
+
+#: github/file_ops.py:525
+#, python-format
+msgid "Upload complete. %d files uploaded, %d unchanged files skipped in: %s."
+msgstr "Вивантаження завершено. Вивантажено файлів: %d, пропущено незмінених файлів: %d. Папка: %s."
+
+#: github/file_ops.py:531
+#, python-format
+msgid "Upload complete. %d files have been uploaded to: %s."
+msgstr "Вивантаження завершено. Вивантажено файлів: %d. Папка: %s."
+
+#: github/file_ops.py:533
+#, python-format
+msgid "Upload complete. File '%s' has been uploaded to: %s."
+msgstr "Вивантаження завершено. Файл «%s» вивантажено у: %s."
+
+#: github/file_ops.py:546 github/file_ops.py:804
+msgid "Upload cancelled by user."
+msgstr "Вивантаження скасовано користувачем."
+
+#: github/file_ops.py:558 github/file_ops.py:816
+#, python-format
+msgid "Upload failed: %s"
+msgstr "Не вдалося вивантажити: %s"
+
+#: github/file_ops.py:571 github/file_ops.py:829
+msgid "Cancelling upload…"
+msgstr "Скасування вивантаження…"
+
+#: github/file_ops.py:602
+#, python-format
+msgid "Upload folder — %s"
+msgstr "Вивантаження папки — %s"
+
+#: github/file_ops.py:628
+#, python-format
+msgid "Uploading folder '%s' (%d files) to: /%s"
+msgstr "Вивантаження папки «%s» (файлів: %d) у: /%s"
+
+#: github/file_ops.py:634 github/file_ops.py:664
+#, python-format
+msgid "Upload folder %s"
+msgstr "Вивантажити папку %s"
+
+#: github/file_ops.py:730
+#, python-format
+msgid "Uploading folder '%s' (%d of %d): %s…"
+msgstr "Вивантаження папки «%s» (%d з %d): %s…"
+
+#: github/file_ops.py:776
+#, python-format
+msgid "No changes detected. All %d files in folder '%s' are already up to date on GitHub."
+msgstr "Змін не виявлено. Усі файли (%d) у папці «%s» вже актуальні на GitHub."
+
+#: github/file_ops.py:781
+#, python-format
+msgid "Upload complete. Folder '%s': %d files uploaded, %d unchanged files skipped in: %s."
+msgstr "Вивантаження завершено. Папка «%s»: вивантажено файлів: %d, пропущено незмінених файлів: %d. Розташування: %s."
+
+#: github/file_ops.py:788
+#, python-format
+msgid "Upload complete. Folder '%s' (%d files) has been uploaded to: %s."
+msgstr "Вивантаження завершено. Папку «%s» (файлів: %d) вивантажено у: %s."
+
+#: github/file_ops.py:850
+#, python-format
+msgid "Delete file — %s"
+msgstr "Видалення файлу — %s"
+
+#: github/file_ops.py:861
+#, python-format
+msgid "Are you sure you want to delete '%s'?"
+msgstr "Ви справді бажаєте видалити «%s»?"
+
+#: github/file_ops.py:871
+msgid "&Delete"
+msgstr "&Видалити"
+
+#: github/file_ops.py:900
+#, python-format
+msgid "Rename / Move Folder — %s"
+msgstr "Перейменування або переміщення папки — %s"
+
+#: github/file_ops.py:901 github/file_ops.py:1043
+#, python-format
+msgid "Current path: /%s (folder)"
+msgstr "Поточний шлях: /%s (папка)"
+
+#: github/file_ops.py:902
+msgid "&New folder name or path:"
+msgstr "&Нова назва папки або шлях:"
+
+#: github/file_ops.py:903
+msgid "New folder name or path"
+msgstr "Нова назва папки або шлях"
+
+#: github/file_ops.py:904
+msgid "Hint: Enter a new folder name to rename, or change the directory path to move."
+msgstr "Підказка: введіть нову назву папки, щоб перейменувати її, або змініть шлях, щоб перемістити її."
+
+#: github/file_ops.py:905
+#, python-format
+msgid "Rename / move folder %s"
+msgstr "Перейменувати або перемістити папку %s"
+
+#: github/file_ops.py:907
+#, python-format
+msgid "Rename / Move File — %s"
+msgstr "Перейменування або переміщення файлу — %s"
+
+#: github/file_ops.py:908 github/file_ops.py:1050
+#, python-format
+msgid "Current path: /%s"
+msgstr "Поточний шлях: /%s"
+
+#: github/file_ops.py:909
+msgid "&New file name or path:"
+msgstr "&Нова назва файлу або шлях:"
+
+#: github/file_ops.py:910
+msgid "New file name or path"
+msgstr "Нова назва файлу або шлях"
+
+#: github/file_ops.py:911
+msgid "Hint: Enter a new file name to rename, or include folders (e.g. 'folder/file.txt') to move."
+msgstr "Підказка: введіть нову назву файлу, щоб перейменувати його, або вкажіть папки (наприклад, «folder/file.txt»), щоб перемістити його."
+
+#: github/file_ops.py:912
+#, python-format
+msgid "Rename / move %s"
+msgstr "Перейменувати або перемістити %s"
+
+#: github/file_ops.py:946
+msgid "&Rename / Move"
+msgstr "&Перейменувати або перемістити"
+
+#: github/file_ops.py:974 github/file_ops.py:1025
+#, python-format
+msgid "Move %s to %s"
+msgstr "Перемістити %s у %s"
+
+#: github/file_ops.py:976
+#, python-format
+msgid "Rename %s to %s"
+msgstr "Перейменувати %s на %s"
+
+#: github/file_ops.py:983
+msgid "Please enter a new folder name or path."
+msgstr "Введіть нову назву папки або шлях."
+
+#: github/file_ops.py:985
+msgid "Please enter a new file name or path."
+msgstr "Введіть нову назву файлу або шлях."
+
+#: github/file_ops.py:992
+msgid "The new path is identical to the current path."
+msgstr "Новий шлях збігається з поточним."
+
+#: github/file_ops.py:1001
+msgid "Cannot move a folder into itself or its subfolder."
+msgstr "Не можна перемістити папку в неї саму або її підпапку."
+
+#: github/file_ops.py:1012 github/file_ops.py:1150
+msgid "Please enter a valid folder path."
+msgstr "Введіть дійсний шлях до папки."
+
+#: github/file_ops.py:1014 github/file_ops.py:1152
+msgid "Please enter a valid file path."
+msgstr "Введіть дійсний шлях до файлу."
+
+#: github/file_ops.py:1042
+#, python-format
+msgid "Copy Folder — %s"
+msgstr "Копіювання папки — %s"
+
+#: github/file_ops.py:1044
+msgid "&Destination folder path:"
+msgstr "&Шлях до папки призначення:"
+
+#: github/file_ops.py:1045
+msgid "Destination folder path"
+msgstr "Шлях до папки призначення"
+
+#: github/file_ops.py:1046
+msgid "Hint: Enter a destination folder path (e.g. 'addon/doc')."
+msgstr "Підказка: введіть шлях до папки призначення (наприклад, «addon/doc»)."
+
+#: github/file_ops.py:1047 github/file_ops.py:1112 github/file_ops.py:1164
+#, python-format
+msgid "Copy folder %s to %s"
+msgstr "Копіювати папку %s у %s"
+
+#: github/file_ops.py:1049
+#, python-format
+msgid "Copy File — %s"
+msgstr "Копіювання файлу — %s"
+
+#: github/file_ops.py:1051
+msgid "&Destination file path:"
+msgstr "&Шлях до файлу призначення:"
+
+#: github/file_ops.py:1052
+msgid "Destination file path"
+msgstr "Шлях до файлу призначення"
+
+#: github/file_ops.py:1053
+msgid "Hint: Enter a destination file path (e.g. 'addon/file.txt')."
+msgstr "Підказка: введіть шлях до файлу призначення (наприклад, «addon/file.txt»)."
+
+#: github/file_ops.py:1054
+#, python-format
+msgid "Copy %s"
+msgstr "Копіювати %s"
+
+#: github/file_ops.py:1088
+msgid "&Copy"
+msgstr "&Копіювати"
+
+#: github/file_ops.py:1114 github/file_ops.py:1166
+#, python-format
+msgid "Copy %s to %s"
+msgstr "Копіювати %s у %s"
+
+#: github/file_ops.py:1121
+msgid "Please enter a destination folder path."
+msgstr "Введіть шлях до папки призначення."
+
+#: github/file_ops.py:1123
+msgid "Please enter a destination file path."
+msgstr "Введіть шлях до файлу призначення."
+
+#: github/file_ops.py:1130
+msgid "The destination path is identical to the current path."
+msgstr "Шлях призначення збігається з поточним шляхом."
+
+#: github/file_ops.py:1139
+msgid "Cannot copy a folder into itself or its subfolder."
+msgstr "Не можна скопіювати папку в неї саму або її підпапку."
+
+#: github/issue_ops.py:435
+#, python-format
+msgid "New issue — %s"
+msgstr "Нове завдання — %s"
+
+#: github/issue_ops.py:448
+msgid "&Template:"
+msgstr "&Шаблон:"
+
+#: github/issue_ops.py:450 github/issue_ops.py:512
+msgid "Blank / Default form"
+msgstr "Порожня / початкова форма"
+
+#: github/issue_ops.py:451
+msgid "Template"
+msgstr "Шаблон"
+
+#: github/issue_ops.py:456 github/pr_ops.py:320 github/store_ops.py:269
+msgid "&Title:"
+msgstr "&Заголовок:"
+
+#: github/issue_ops.py:459 github/issue_ops.py:966
+#: github/notification_ops.py:279 github/pr_ops.py:323 github/pr_ops.py:588
+#: github/store_ops.py:272
+msgid "Title"
+msgstr "Заголовок"
+
+#: github/issue_ops.py:462 github/pr_ops.py:353 github/repo_ops.py:158
+#: github/repo_ops.py:562
+msgid "&Description (optional):"
+msgstr "&Опис (необов’язково):"
+
+#: github/issue_ops.py:465 github/repo_ops.py:161
+msgid "Description (optional)"
+msgstr "Опис (необов’язково)"
+
+#: github/issue_ops.py:469
+msgid "&Add file…"
+msgstr "Додати &файл…"
+
+#: github/issue_ops.py:470
+msgid "Add file"
+msgstr "Додати файл"
+
+#: github/issue_ops.py:476
+msgid "&Submit new issue"
+msgstr "&Надіслати нове завдання"
+
+#: github/issue_ops.py:514
+msgid "Unnamed template"
+msgstr "Шаблон без назви"
+
+#: github/issue_ops.py:538 github/issue_ops.py:682
+msgid "All supported files (*.log;*.txt;*.json;*.md;*.py;*.ini;*.diff;*.patch)"
+msgstr "Усі підтримувані файли (*.log;*.txt;*.json;*.md;*.py;*.ini;*.diff;*.patch)"
+
+#: github/issue_ops.py:540 github/issue_ops.py:684
+msgid "Log and text files (*.log;*.txt)"
+msgstr "Файли журналів і текстові файли (*.log;*.txt)"
+
+#: github/issue_ops.py:542 github/issue_ops.py:686
+msgid "All files (*.*)"
+msgstr "Усі файли (*.*)"
+
+#: github/issue_ops.py:547 github/issue_ops.py:691
+msgid "Select file to attach"
+msgstr "Виберіть файл для прикріплення"
+
+#: github/issue_ops.py:564 github/issue_ops.py:708
+#, python-format
+msgid "The selected file is too large (%s MB). Maximum attachment size is 1 MB."
+msgstr "Вибраний файл завеликий (%s МБ). Максимальний розмір вкладення — 1 МБ."
+
+#: github/issue_ops.py:584 github/issue_ops.py:728
+msgid "Could not read file."
+msgstr "Не вдалося прочитати файл."
+
+#: github/issue_ops.py:606 github/issue_ops.py:750
+#, python-format
+msgid "Attachment: %s"
+msgstr "Вкладення: %s"
+
+#: github/issue_ops.py:620 github/issue_ops.py:764
+#, python-format
+msgid "File '%s' attached."
+msgstr "Файл «%s» прикріплено."
+
+#: github/issue_ops.py:625 github/store_ops.py:406
+msgid "Please enter an issue title."
+msgstr "Введіть заголовок завдання."
+
+#: github/issue_ops.py:651
+#, python-format
+msgid "Add comment — %s"
+msgstr "Додавання коментаря — %s"
+
+#: github/issue_ops.py:658
+msgid "&Comment:"
+msgstr "&Коментар:"
+
+#: github/issue_ops.py:661 github/notification_ops.py:56
+msgid "Comment"
+msgstr "Коментар"
+
+#: github/issue_ops.py:665
+msgid "&Add comment"
+msgstr "&Додати коментар"
+
+#: github/issue_ops.py:769
+msgid "Please enter comment text."
+msgstr "Введіть текст коментаря."
+
+#: github/issue_ops.py:788
+#, python-format
+msgid "Issue #%s: %s"
+msgstr "Завдання №%s: %s"
+
+#: github/issue_ops.py:801 github/issue_ops.py:953 github/issue_ops.py:1119
+#: github/pr_ops.py:472 github/pr_ops.py:576 github/pr_ops.py:723
+msgid "Closed"
+msgstr "Закрито"
+
+#: github/issue_ops.py:801 github/issue_ops.py:953 github/issue_ops.py:1119
+#: github/pr_ops.py:472 github/pr_ops.py:576 github/pr_ops.py:723
+msgid "Open"
+msgstr "Відкрито"
+
+#: github/issue_ops.py:802
+#, python-format
+msgid "State: %s | Author: %s | Comments: %s"
+msgstr "Стан: %s | Автор: %s | Коментарів: %s"
+
+#: github/issue_ops.py:817
+msgid "Issue details and comments"
+msgstr "Подробиці завдання та коментарі"
+
+#: github/issue_ops.py:822 github/pr_ops.py:445
+msgid "&Add comment…"
+msgstr "&Додати коментар…"
+
+#: github/issue_ops.py:826 github/issue_ops.py:1168 github/issue_ops.py:1223
+msgid "&Reopen issue"
+msgstr "&Відкрити завдання повторно"
+
+#: github/issue_ops.py:826 github/issue_ops.py:991 github/issue_ops.py:1163
+#: github/issue_ops.py:1170 github/issue_ops.py:1223
+msgid "&Close issue"
+msgstr "&Закрити завдання"
+
+#: github/issue_ops.py:831 github/release_ops.py:438
+msgid "&Copy text"
+msgstr "&Копіювати текст"
+
+#: github/issue_ops.py:853 github/pr_ops.py:481 github/search_ops.py:233
+msgid "(No description provided.)"
+msgstr "(Опис не надано.)"
+
+#: github/issue_ops.py:857 github/issue_ops.py:968
+msgid "Comments"
+msgstr "Коментарі"
+
+#: github/issue_ops.py:859
+#, python-format
+msgid "Comment #%s"
+msgstr "Коментар №%s"
+
+#: github/issue_ops.py:862
+msgid "No comments yet."
+msgstr "Коментарів ще немає."
+
+#: github/issue_ops.py:922
+msgid "Issue details copied to clipboard."
+msgstr "Подробиці завдання скопійовано в буфер обміну."
+
+#: github/issue_ops.py:935
+#, python-format
+msgid "Issues — %s"
+msgstr "Завдання — %s"
+
+#: github/issue_ops.py:950 github/notification_ops.py:262 github/pr_ops.py:573
+msgid "&Filter:"
+msgstr "&Фільтр:"
+
+#: github/issue_ops.py:953 github/notification_ops.py:265 github/pr_ops.py:576
+msgid "All"
+msgstr "Усі"
+
+#: github/issue_ops.py:955 github/notification_ops.py:267 github/pr_ops.py:578
+msgid "Filter"
+msgstr "Фільтр"
+
+#: github/issue_ops.py:963
+msgid "Issues"
+msgstr "Завдання"
+
+#: github/issue_ops.py:964 github/pr_ops.py:586
+msgid "Number"
+msgstr "Номер"
+
+#: github/issue_ops.py:965 github/notification_ops.py:277 github/pr_ops.py:587
+msgid "State"
+msgstr "Стан"
+
+#: github/issue_ops.py:987 github/issue_ops.py:1220
+msgid "&View issue…"
+msgstr "&Переглянути завдання…"
+
+#: github/issue_ops.py:1092
+msgid "Loading issues…"
+msgstr "Завантаження завдань…"
+
+#: github/issue_ops.py:1128
+#, python-format
+msgid "%s issues listed."
+msgstr "Завдань у списку: %s."
+
+#: github/issue_ops.py:1137
+msgid "No issues found."
+msgstr "Завдань не знайдено."
+
+#: github/issue_ops.py:1148
+msgid "Could not load issues."
+msgstr "Не вдалося завантажити завдання."
+
+#: github/issue_ops.py:1180
+msgid "Please select an issue first."
+msgstr "Спочатку виберіть завдання."
+
+#: github/issue_ops.py:1184
+msgid "Closing issue…"
+msgstr "Закриття завдання…"
+
+#: github/issue_ops.py:1184
+msgid "Reopening issue…"
+msgstr "Повторне відкриття завдання…"
+
+#: github/issue_ops.py:1195 github/issue_ops.py:1349
+#: github/notification_ops.py:669
+msgid "Issue closed."
+msgstr "Завдання закрито."
+
+#: github/issue_ops.py:1195 github/issue_ops.py:1349
+#: github/notification_ops.py:669
+msgid "Issue reopened."
+msgstr "Завдання відкрито повторно."
+
+#: github/issue_ops.py:1208 github/issue_ops.py:1364
+#: github/notification_ops.py:682
+msgid "Failed to change issue state."
+msgstr "Не вдалося змінити стан завдання."
+
+#: github/issue_ops.py:1232
+msgid "&Copy issue link"
+msgstr "&Копіювати посилання на завдання"
+
+#: github/issue_ops.py:1235 github/notification_ops.py:306
+#: github/search_ops.py:342 github/search_ops.py:595
+msgid "&Open on web"
+msgstr "&Відкрити в браузері"
+
+#: github/issue_ops.py:1254
+msgid "Issue link copied to clipboard."
+msgstr "Посилання на завдання скопійовано в буфер обміну."
+
+#: github/issue_ops.py:1264
+msgid "Opening issue on web…"
+msgstr "Відкриття завдання в браузері…"
+
+#: github/issue_ops.py:1275 github/notification_ops.py:571
+msgid "Loading issue…"
+msgstr "Завантаження завдання…"
+
+#: github/issue_ops.py:1319 github/notification_ops.py:641
+#: github/notification_ops.py:869 github/pr_ops.py:819
+msgid "Comment added successfully."
+msgstr "Коментар успішно додано."
+
+#: github/issue_ops.py:1333 github/notification_ops.py:653
+#: github/notification_ops.py:880 github/pr_ops.py:833
+msgid "Failed to add comment."
+msgstr "Не вдалося додати коментар."
+
+#: github/notification_ops.py:53
+msgid "Mention"
+msgstr "Згадка"
+
+#: github/notification_ops.py:54
+msgid "Subscribed"
+msgstr "Підписка"
+
+#: github/notification_ops.py:57
+msgid "Assigned"
+msgstr "Призначення"
+
+#: github/notification_ops.py:58
+msgid "State change"
+msgstr "Зміна стану"
+
+#: github/notification_ops.py:59
+msgid "Review requested"
+msgstr "Запит на перевірку"
+
+#: github/notification_ops.py:60
+msgid "Automatic activity"
+msgstr "Автоматична активність"
+
+#: github/notification_ops.py:67
+msgid "Issue"
+msgstr "Завдання"
+
+#: github/notification_ops.py:68
+msgid "Pull Request"
+msgstr "Запит на об’єднання"
+
+#: github/notification_ops.py:69 github/release_ops.py:289
+#: github/release_ops.py:369 github/release_ops.py:1117
+msgid "Release"
+msgstr "Випуск"
+
+#: github/notification_ops.py:248
+msgid "GitHub Notifications"
+msgstr "Сповіщення GitHub"
+
+#: github/notification_ops.py:265
+msgid "Only unread"
+msgstr "Лише непрочитані"
+
+#: github/notification_ops.py:275
+msgid "Notifications"
+msgstr "Сповіщення"
+
+#: github/notification_ops.py:276 github/search_ops.py:304
+msgid "Repository"
+msgstr "Репозиторій"
+
+#: github/notification_ops.py:280
+msgid "Reason"
+msgstr "Причина"
+
+#: github/notification_ops.py:294
+msgid "&View notification…"
+msgstr "&Переглянути сповіщення…"
+
+#: github/notification_ops.py:298
+msgid "&Mark as read"
+msgstr "Позначити &як прочитане"
+
+#: github/notification_ops.py:302
+msgid "Mark &all as read"
+msgstr "Позначити &всі як прочитані"
+
+#: github/notification_ops.py:390
+msgid "Loading notifications…"
+msgstr "Завантаження сповіщень…"
+
+#: github/notification_ops.py:419
+msgid "Unread"
+msgstr "Непрочитано"
+
+#: github/notification_ops.py:419 github/notification_ops.py:546
+msgid "Read"
+msgstr "Прочитано"
+
+#: github/notification_ops.py:428
+#, python-format
+msgid "%s notifications listed."
+msgstr "Сповіщень у списку: %s."
+
+#: github/notification_ops.py:435
+msgid "No notifications found."
+msgstr "Сповіщень не знайдено."
+
+#: github/notification_ops.py:446
+msgid "Could not load notifications."
+msgstr "Не вдалося завантажити сповіщення."
+
+#: github/notification_ops.py:470
+msgid "Notification marked as read."
+msgstr "Сповіщення позначено як прочитане."
+
+#: github/notification_ops.py:480
+msgid "Failed to mark notification as read."
+msgstr "Не вдалося позначити сповіщення як прочитане."
+
+#: github/notification_ops.py:498
+msgid "All notifications marked as read."
+msgstr "Усі сповіщення позначено як прочитані."
+
+#: github/notification_ops.py:508
+msgid "Failed to mark all notifications as read."
+msgstr "Не вдалося позначити всі сповіщення як прочитані."
+
+#: github/notification_ops.py:529
+msgid "Could not open notification address."
+msgstr "Не вдалося відкрити адресу сповіщення."
+
+#: github/notification_ops.py:708
+msgid "Loading release…"
+msgstr "Завантаження випуску…"
+
+#: github/notification_ops.py:782 github/pr_ops.py:769
+msgid "Loading pull request…"
+msgstr "Завантаження запиту на об’єднання…"
+
+#: github/notification_ops.py:887 github/pr_ops.py:841
+#, python-format
+msgid "Are you sure you want to merge pull request #%s into '%s'?"
+msgstr "Ви справді бажаєте об’єднати зміни із запиту №%s з гілкою «%s»?"
+
+#: github/notification_ops.py:888 github/pr_ops.py:842
+msgid "Merge Pull Request"
+msgstr "Об’єднання змін"
+
+#: github/notification_ops.py:905 github/pr_ops.py:859
+msgid "Pull request merged successfully."
+msgstr "Зміни із запиту успішно об’єднано."
+
+#: github/notification_ops.py:919 github/pr_ops.py:873
+msgid "Failed to merge pull request."
+msgstr "Не вдалося об’єднати зміни із запиту."
+
+#: github/notification_ops.py:939 github/pr_ops.py:893
+msgid "Pull request closed."
+msgstr "Запит на об’єднання закрито."
+
+#: github/notification_ops.py:939 github/pr_ops.py:893
+msgid "Pull request reopened."
+msgstr "Запит на об’єднання відкрито повторно."
+
+#: github/notification_ops.py:952 github/pr_ops.py:908
+msgid "Failed to change pull request state."
+msgstr "Не вдалося змінити стан запиту на об’єднання."
+
+#: github/pr_ops.py:311
+#, python-format
+msgid "Open New Pull Request — %s"
+msgstr "Створити новий запит на об’єднання — %s"
+
+#: github/pr_ops.py:327
+msgid "&Source branch (Head):"
+msgstr "&Вихідна гілка (Head):"
+
+#: github/pr_ops.py:334 github/repo_ops.py:484
+msgid "Source branch"
+msgstr "Вихідна гілка"
+
+#: github/pr_ops.py:338
+msgid "&Target branch (Base):"
+msgstr "&Цільова гілка (Base):"
+
+#: github/pr_ops.py:349 github/release_ops.py:744
+msgid "Target branch"
+msgstr "Цільова гілка"
+
+#: github/pr_ops.py:356 github/repo_ops.py:565 github/search_ops.py:308
+msgid "Description"
+msgstr "Опис"
+
+#: github/pr_ops.py:361
+msgid "&Create pull request"
+msgstr "&Створити запит на об’єднання"
+
+#: github/pr_ops.py:379
+msgid "Please enter a title for the pull request."
+msgstr "Введіть заголовок запиту на об’єднання."
+
+#: github/pr_ops.py:385
+msgid "Source and target branches cannot be the same."
+msgstr "Вихідна й цільова гілки не можуть збігатися."
+
+#: github/pr_ops.py:410
+#, python-format
+msgid "Pull Request #%s — %s"
+msgstr "Запит на об’єднання №%s — %s"
+
+#: github/pr_ops.py:425
+msgid "&Pull request details and changes:"
+msgstr "&Подробиці запиту на об’єднання та зміни:"
+
+#: github/pr_ops.py:433
+msgid "Pull request details"
+msgstr "Подробиці запиту на об’єднання"
+
+#: github/pr_ops.py:440
+msgid "&Merge pull request…"
+msgstr "О&б’єднати зміни…"
+
+#: github/pr_ops.py:450
+msgid "&Close pull request"
+msgstr "&Закрити запит на об’єднання"
+
+#: github/pr_ops.py:450
+msgid "&Reopen pull request"
+msgstr "&Відкрити запит на об’єднання повторно"
+
+#: github/pr_ops.py:474 github/pr_ops.py:723
+msgid "Merged"
+msgstr "Об’єднано"
+
+#: github/pr_ops.py:476
+msgid "Pull Request:"
+msgstr "Запит на об’єднання:"
+
+#: github/pr_ops.py:477
+msgid "State:"
+msgstr "Стан:"
+
+#: github/pr_ops.py:478
+msgid "Branches:"
+msgstr "Гілки:"
+
+#: github/pr_ops.py:480 github/search_ops.py:232
+msgid "Description:"
+msgstr "Опис:"
+
+#: github/pr_ops.py:483
+#, python-format
+msgid "Changed Files (%s):"
+msgstr "Змінені файли (%s):"
+
+#: github/pr_ops.py:486
+msgid "(Could not load file changes.)"
+msgstr "(Не вдалося завантажити зміни файлу.)"
+
+#: github/pr_ops.py:488
+msgid "(No files changed.)"
+msgstr "(Жодного файлу не змінено.)"
+
+#: github/pr_ops.py:497
+#, python-format
+msgid "Comments (%s):"
+msgstr "Коментарі (%s):"
+
+#: github/pr_ops.py:499
+msgid "(Could not load comments.)"
+msgstr "(Не вдалося завантажити коментарі.)"
+
+#: github/pr_ops.py:501
+msgid "(No comments yet.)"
+msgstr "(Коментарів ще немає.)"
+
+#: github/pr_ops.py:516
+msgid "Pull request details copied to clipboard."
+msgstr "Подробиці запиту на об’єднання скопійовано в буфер обміну."
+
+#: github/pr_ops.py:558
+#, python-format
+msgid "Pull Requests — %s"
+msgstr "Запити на об’єднання — %s"
+
+#: github/pr_ops.py:585
+msgid "Pull Requests"
+msgstr "Запити на об’єднання"
+
+#: github/pr_ops.py:590
+msgid "Branches"
+msgstr "Гілки"
+
+#: github/pr_ops.py:603
+msgid "&View pull request…"
+msgstr "&Переглянути запит на об’єднання…"
+
+#: github/pr_ops.py:607
+msgid "&New pull request…"
+msgstr "&Новий запит на об’єднання…"
+
+#: github/pr_ops.py:696
+msgid "Loading pull requests…"
+msgstr "Завантаження запитів на об’єднання…"
+
+#: github/pr_ops.py:733
+#, python-format
+msgid "%s pull requests listed."
+msgstr "Запитів на об’єднання у списку: %s."
+
+#: github/pr_ops.py:740
+msgid "No pull requests found."
+msgstr "Запитів на об’єднання не знайдено."
+
+#: github/pr_ops.py:751
+msgid "Could not load pull requests."
+msgstr "Не вдалося завантажити запити на об’єднання."
+
+#: github/pr_ops.py:945
+msgid "At least two branches are required to create a pull request."
+msgstr "Для створення запиту на об’єднання потрібні щонайменше дві гілки."
+
+#: github/pr_ops.py:961
+msgid "Creating pull request…"
+msgstr "Створення запиту на об’єднання…"
+
+#: github/pr_ops.py:987
+msgid "Pull request created successfully."
+msgstr "Запит на об’єднання успішно створено."
+
+#: github/pr_ops.py:998
+msgid "Failed to create pull request."
+msgstr "Не вдалося створити запит на об’єднання."
+
+#: github/release_ops.py:292
+#, python-format
+msgid "Edit Release — %s"
+msgstr "Редагування випуску — %s"
+
+#: github/release_ops.py:301
+msgid "&Version tag:"
+msgstr "&Тег версії:"
+
+#: github/release_ops.py:304 github/release_ops.py:730
+msgid "Version tag"
+msgstr "Тег версії"
+
+#: github/release_ops.py:308
+msgid "&Release title:"
+msgstr "&Заголовок випуску:"
+
+#: github/release_ops.py:311 github/release_ops.py:737
+msgid "Release title"
+msgstr "Заголовок випуску"
+
+#: github/release_ops.py:315 github/release_ops.py:748
+msgid "&Mark as pre-release"
+msgstr "&Позначити як попередній випуск"
+
+#: github/release_ops.py:317 github/release_ops.py:749
+msgid "Mark as pre-release"
+msgstr "Позначити як попередній випуск"
+
+#: github/release_ops.py:321 github/release_ops.py:384
+msgid "&Release notes:"
+msgstr "&Примітки до випуску:"
+
+#: github/release_ops.py:324 github/release_ops.py:392
+#: github/release_ops.py:756
+msgid "Release notes"
+msgstr "Примітки до випуску"
+
+#: github/release_ops.py:329 github/repo_ops.py:596
+msgid "&Save changes"
+msgstr "З&берегти зміни"
+
+#: github/release_ops.py:347 github/release_ops.py:807
+msgid "Please enter a version tag."
+msgstr "Введіть тег версії."
+
+#: github/release_ops.py:372
+#, python-format
+msgid "Release Details — %s"
+msgstr "Подробиці випуску — %s"
+
+#: github/release_ops.py:397
+#, python-format
+msgid "&Downloadable files (%s):"
+msgstr "&Файли для завантаження (%s):"
+
+#: github/release_ops.py:401
+msgid "Downloadable files"
+msgstr "Файли для завантаження"
+
+#: github/release_ops.py:403
+msgid "Size"
+msgstr "Розмір"
+
+#: github/release_ops.py:404
+msgid "Downloads"
+msgstr "Завантаження"
+
+#: github/release_ops.py:428 github/release_ops.py:519
+msgid "Copy download &link"
+msgstr "Копіювати &посилання для завантаження"
+
+#: github/release_ops.py:433 github/release_ops.py:521
+msgid "Copy &SHA256 hash"
+msgstr "Копіювати &хеш SHA256"
+
+#: github/release_ops.py:460
+msgid "Version:"
+msgstr "Версія:"
+
+#: github/release_ops.py:463 github/release_ops.py:1013
+msgid "Draft"
+msgstr "Чернетка"
+
+#: github/release_ops.py:465 github/release_ops.py:1015
+msgid "Pre-release"
+msgstr "Попередній випуск"
+
+#: github/release_ops.py:468
+msgid "(No release notes provided.)"
+msgstr "(Примітки до випуску не надано.)"
+
+#: github/release_ops.py:535 github/release_ops.py:560
+#: github/release_ops.py:649
+msgid "No downloadable files available."
+msgstr "Немає доступних файлів для завантаження."
+
+#: github/release_ops.py:540 github/release_ops.py:579
+msgid "No download link available for this file."
+msgstr "Для цього файлу немає посилання для завантаження."
+
+#: github/release_ops.py:545
+msgid "Download link copied to clipboard."
+msgstr "Посилання для завантаження скопійовано в буфер обміну."
+
+#: github/release_ops.py:568 github/release_ops.py:607
+msgid "SHA256 hash copied to clipboard."
+msgstr "Хеш SHA256 скопійовано в буфер обміну."
+
+#: github/release_ops.py:582
+#, python-format
+msgid "Calculating SHA256: %s…"
+msgstr "Обчислення SHA256: %s…"
+
+#: github/release_ops.py:621
+msgid "Could not calculate SHA256."
+msgstr "Не вдалося обчислити SHA256."
+
+#: github/release_ops.py:634
+msgid "Release details copied to clipboard."
+msgstr "Подробиці випуску скопійовано в буфер обміну."
+
+#: github/release_ops.py:668
+#, python-format
+msgid "Downloading: %s…"
+msgstr "Завантаження: %s…"
+
+#: github/release_ops.py:699
+#, python-format
+msgid "File successfully downloaded: %s"
+msgstr "Файл успішно завантажено: %s"
+
+#: github/release_ops.py:704
+msgid "Download failed."
+msgstr "Не вдалося завантажити."
+
+#: github/release_ops.py:717
+#, python-format
+msgid "Create New Release — %s"
+msgstr "Створити новий випуск — %s"
+
+#: github/release_ops.py:727
+msgid "&Version tag (e.g. v1.0):"
+msgstr "&Тег версії (наприклад, v1.0):"
+
+#: github/release_ops.py:734
+msgid "&Release title (optional):"
+msgstr "&Заголовок випуску (необов’язково):"
+
+#: github/release_ops.py:741
+msgid "&Target branch:"
+msgstr "&Цільова гілка:"
+
+#: github/release_ops.py:753
+msgid "&Release notes (optional):"
+msgstr "&Примітки до випуску (необов’язково):"
+
+#: github/release_ops.py:760
+msgid "&Attach package file (optional):"
+msgstr "&Прикріпити файл пакета (необов’язково):"
+
+#: github/release_ops.py:765
+msgid "Package file path"
+msgstr "Шлях до файлу пакета"
+
+#: github/release_ops.py:768
+msgid "&Browse…"
+msgstr "&Огляд…"
+
+#: github/release_ops.py:776
+msgid "&Publish release"
+msgstr "&Опублікувати випуск"
+
+#: github/release_ops.py:797
+msgid "Select package file"
+msgstr "Виберіть файл пакета"
+
+#: github/release_ops.py:798
+msgid "All files (*.*)|*.*|NVDA Add-on (*.nvda-addon)|*.nvda-addon|ZIP files (*.zip)|*.zip"
+msgstr "Усі файли (*.*)|*.*|Додаток NVDA (*.nvda-addon)|*.nvda-addon|Файли ZIP (*.zip)|*.zip"
+
+#: github/release_ops.py:813
+msgid "Selected package file does not exist."
+msgstr "Вибраний файл пакета не існує."
+
+#: github/release_ops.py:853
+#, python-format
+msgid "Releases — %s"
+msgstr "Випуски — %s"
+
+#: github/release_ops.py:868
+msgid "Releases"
+msgstr "Випуски"
+
+#: github/release_ops.py:869
+msgid "Version"
+msgstr "Версія"
+
+#: github/release_ops.py:870
+msgid "Tag"
+msgstr "Тег"
+
+#: github/release_ops.py:873
+msgid "Files"
+msgstr "Файли"
+
+#: github/release_ops.py:886
+msgid "&Release details…"
+msgstr "&Подробиці випуску…"
+
+#: github/release_ops.py:890
+msgid "&Edit release…"
+msgstr "&Редагувати випуск…"
+
+#: github/release_ops.py:894
+msgid "&Delete release…"
+msgstr "&Видалити випуск…"
+
+#: github/release_ops.py:984
+msgid "Loading releases…"
+msgstr "Завантаження випусків…"
+
+#: github/release_ops.py:1027
+#, python-format
+msgid "%s releases listed."
+msgstr "Випусків у списку: %s."
+
+#: github/release_ops.py:1034
+msgid "No releases found."
+msgstr "Випусків не знайдено."
+
+#: github/release_ops.py:1045
+msgid "Could not load releases."
+msgstr "Не вдалося завантажити випуски."
+
+#: github/release_ops.py:1094
+msgid "Release updated successfully."
+msgstr "Випуск успішно оновлено."
+
+#: github/release_ops.py:1104
+msgid "Failed to update release."
+msgstr "Не вдалося оновити випуск."
+
+#: github/release_ops.py:1119
+#, python-format
+msgid "Are you sure you want to delete the release '%s'? This action cannot be undone."
+msgstr "Ви справді бажаєте видалити випуск «%s»? Цю дію не можна скасувати."
+
+#: github/release_ops.py:1120
+msgid "Delete Release"
+msgstr "Видалення випуску"
+
+#: github/release_ops.py:1132
+msgid "Release deleted successfully."
+msgstr "Випуск успішно видалено."
+
+#: github/release_ops.py:1142
+msgid "Failed to delete release."
+msgstr "Не вдалося видалити випуск."
+
+#: github/repo_ops.py:143
+msgid "GitHub — Create New Repository"
+msgstr "GitHub — створити новий репозиторій"
+
+#: github/repo_ops.py:151
+msgid "&Repository name:"
+msgstr "&Назва репозиторію:"
+
+#: github/repo_ops.py:154
+msgid "Repository name"
+msgstr "Назва репозиторію"
+
+#: github/repo_ops.py:165 github/repo_ops.py:569
+msgid "Public"
+msgstr "Публічний"
+
+#: github/repo_ops.py:165 github/repo_ops.py:569
+msgid "Private"
+msgstr "Приватний"
+
+#: github/repo_ops.py:168 github/repo_ops.py:572
+msgid "Visibility:"
+msgstr "Видимість:"
+
+#: github/repo_ops.py:173 github/repo_ops.py:578
+msgid "Visibility"
+msgstr "Видимість"
+
+#: github/repo_ops.py:177
+msgid "&Initialize this repository with a README.md"
+msgstr "&Ініціалізувати цей репозиторій файлом README.md"
+
+#: github/repo_ops.py:179
+msgid "Initialize with README"
+msgstr "Ініціалізувати файлом README"
+
+#: github/repo_ops.py:183
+msgid "&License (optional):"
+msgstr "&Ліцензія (необов’язково):"
+
+#: github/repo_ops.py:186
+msgid "None"
+msgstr "Немає"
+
+#: github/repo_ops.py:199
+msgid "License (optional)"
+msgstr "Ліцензія (необов’язково)"
+
+#: github/repo_ops.py:205
+msgid "&Create repository"
+msgstr "&Створити репозиторій"
+
+#: github/repo_ops.py:223
+msgid "Please enter a repository name."
+msgstr "Введіть назву репозиторію."
+
+#: github/repo_ops.py:232
+msgid "Repository name can only contain letters, numbers, hyphens, underscores, and dots."
+msgstr "Назва репозиторію може містити лише літери, цифри, дефіси, символи підкреслення та крапки."
+
+#: github/repo_ops.py:467
+#, python-format
+msgid "Create New Branch — %s"
+msgstr "Створити нову гілку — %s"
+
+#: github/repo_ops.py:477
+msgid "&Source branch:"
+msgstr "&Вихідна гілка:"
+
+#: github/repo_ops.py:488
+msgid "&New branch name:"
+msgstr "&Назва нової гілки:"
+
+#: github/repo_ops.py:491
+msgid "New branch name"
+msgstr "Назва нової гілки"
+
+#: github/repo_ops.py:496
+msgid "&Create branch"
+msgstr "&Створити гілку"
+
+#: github/repo_ops.py:514
+msgid "Please enter a branch name."
+msgstr "Введіть назву гілки."
+
+#: github/repo_ops.py:519
+msgid "Branch name contains invalid characters. Use letters, numbers, hyphens, and slashes."
+msgstr "Назва гілки містить недопустимі символи. Використовуйте літери, цифри, дефіси та похилі риски."
+
+#: github/repo_ops.py:527
+msgid "A branch with this name already exists."
+msgstr "Гілка з такою назвою вже існує."
+
+#: github/repo_ops.py:549
+#, python-format
+msgid "Repository Settings — %s"
+msgstr "Налаштування репозиторію — %s"
+
+#: github/repo_ops.py:559 github/stats_ops.py:185
+#, python-format
+msgid "Repository: %s"
+msgstr "Репозиторій: %s"
+
+#: github/repo_ops.py:582
+msgid "&Archive this repository (make it read-only)"
+msgstr "&Архівувати цей репозиторій (зробити доступним лише для читання)"
+
+#: github/repo_ops.py:584
+msgid "Archive repository"
+msgstr "Архівувати репозиторій"
+
+#: github/repo_ops.py:588
+msgid "Danger Zone"
+msgstr "Небезпечні дії"
+
+#: github/repo_ops.py:640
+msgid "Delete Repository — Confirmation"
+msgstr "Видалення репозиторію — підтвердження"
+
+#: github/repo_ops.py:652
+#, python-format
+msgid "Warning: This action cannot be undone. This will permanently delete the repository '%s', its code, branches, issues, and releases."
+msgstr "Попередження: цю дію не можна скасувати. Репозиторій «%s», його код, гілки, завдання та випуски буде видалено назавжди."
+
+#: github/repo_ops.py:659
+#, python-format
+msgid "To confirm deletion, please type the repository name (%s) below:"
+msgstr "Для підтвердження видалення введіть нижче назву репозиторію (%s):"
+
+#: github/repo_ops.py:664
+msgid "Repository confirmation name"
+msgstr "Назва репозиторію для підтвердження"
+
+#: github/repo_ops.py:671
+msgid "I understand, &delete this repository"
+msgstr "Я розумію, &видалити цей репозиторій"
+
+#: github/repo_ops.py:703 github/repo_ops.py:715
+#, python-format
+msgid "To confirm deletion, please type the repository name '%s' exactly."
+msgstr "Для підтвердження видалення введіть точну назву репозиторію «%s»."
+
+#: github/repo_ops.py:704 github/repo_ops.py:716
+msgid "Confirmation Required"
+msgstr "Потрібне підтвердження"
+
+#: github/search_ops.py:189
+#, python-format
+msgid "Repository Details — %s"
+msgstr "Подробиці репозиторію — %s"
+
+#: github/search_ops.py:197
+msgid "&Repository information:"
+msgstr "&Інформація про репозиторій:"
+
+#: github/search_ops.py:205
+msgid "Repository information"
+msgstr "Інформація про репозиторій"
+
+#: github/search_ops.py:227
+msgid "Repository:"
+msgstr "Репозиторій:"
+
+#: github/search_ops.py:228
+msgid "Stars:"
+msgstr "Зірки:"
+
+#: github/search_ops.py:228
+msgid "Forks:"
+msgstr "Форки:"
+
+#: github/search_ops.py:228
+msgid "Language:"
+msgstr "Мова:"
+
+#: github/search_ops.py:228
+msgid "(Not specified)"
+msgstr "(Не вказано)"
+
+#: github/search_ops.py:229
+msgid "Web Address:"
+msgstr "Веб-адреса:"
+
+#: github/search_ops.py:230
+msgid "Default branch:"
+msgstr "Початкова гілка:"
+
+#: github/search_ops.py:242
+msgid "Repository details copied to clipboard."
+msgstr "Подробиці репозиторію скопійовано в буфер обміну."
+
+#: github/search_ops.py:272
+msgid "Explore GitHub Repositories"
+msgstr "Огляд репозиторіїв GitHub"
+
+#: github/search_ops.py:286
+msgid "&Search keywords:"
+msgstr "&Ключові слова пошуку:"
+
+#: github/search_ops.py:290
+msgid "Search keywords"
+msgstr "Ключові слова пошуку"
+
+#: github/search_ops.py:294
+msgid "&Search"
+msgstr "&Шукати"
+
+#: github/search_ops.py:303
+msgid "Search results"
+msgstr "Результати пошуку"
+
+#: github/search_ops.py:305
+msgid "Stars"
+msgstr "Зірки"
+
+#: github/search_ops.py:306
+msgid "Forks"
+msgstr "Форки"
+
+#: github/search_ops.py:307
+msgid "Language"
+msgstr "Мова"
+
+#: github/search_ops.py:322 github/search_ops.py:589
+msgid "&Repository details…"
+msgstr "&Подробиці репозиторію…"
+
+#: github/search_ops.py:334 github/search_ops.py:593
+msgid "&Star / Unstar"
+msgstr "&Поставити або зняти зірку"
+
+#: github/search_ops.py:338 github/search_ops.py:594
+msgid "&Fork to my account…"
+msgstr "&Створити форк у моєму обліковому записі…"
+
+#: github/search_ops.py:425
+msgid "Please enter a search keyword."
+msgstr "Введіть ключове слово для пошуку."
+
+#: github/search_ops.py:425
+msgid "Search"
+msgstr "Пошук"
+
+#: github/search_ops.py:431
+#, python-format
+msgid "Searching repositories: %s…"
+msgstr "Пошук репозиторіїв: %s…"
+
+#: github/search_ops.py:486
+msgid "Search failed."
+msgstr "Не вдалося виконати пошук."
+
+#: github/search_ops.py:618
+msgid "Could not open repository address."
+msgstr "Не вдалося відкрити адресу репозиторію."
+
+#: github/search_ops.py:643
+#, python-format
+msgid "Repository starred: %s"
+msgstr "Репозиторій позначено зіркою: %s"
+
+#: github/search_ops.py:643
+#, python-format
+msgid "Star removed: %s"
+msgstr "Зірку знято: %s"
+
+#: github/search_ops.py:653
+msgid "Star operation failed."
+msgstr "Не вдалося поставити або зняти зірку."
+
+#: github/search_ops.py:668
+#, python-format
+msgid "Do you want to fork '%s' to your GitHub account?"
+msgstr "Бажаєте створити форк «%s» у своєму обліковому записі GitHub?"
+
+#: github/search_ops.py:669
+msgid "Fork Repository"
+msgstr "Створення форку репозиторію"
+
+#: github/search_ops.py:676
+#, python-format
+msgid "Forking repository: %s…"
+msgstr "Створення форку репозиторію: %s…"
+
+#: github/search_ops.py:692
+#, python-format
+msgid "Repository successfully forked: %s"
+msgstr "Форк репозиторію успішно створено: %s"
+
+#: github/search_ops.py:702
+msgid "Failed to fork repository."
+msgstr "Не вдалося створити форк репозиторію."
+
+#: github/stats_ops.py:184
+msgid "General Overview"
+msgstr "Загальний огляд"
+
+#: github/stats_ops.py:186
+#, python-format
+msgid "Stars: %d"
+msgstr "Зірок: %d"
+
+#: github/stats_ops.py:187
+#, python-format
+msgid "Forks: %d"
+msgstr "Форків: %d"
+
+#: github/stats_ops.py:188
+#, python-format
+msgid "Watchers (subscribers): %d"
+msgstr "Підписників: %d"
+
+#: github/stats_ops.py:189
+#, python-format
+msgid "Open issues: %d"
+msgstr "Відкритих завдань: %d"
+
+#: github/stats_ops.py:190
+#, python-format
+msgid "Repository size: %s"
+msgstr "Розмір репозиторію: %s"
+
+#: github/stats_ops.py:191
+#, python-format
+msgid "Created: %s"
+msgstr "Створено: %s"
+
+#: github/stats_ops.py:192
+#, python-format
+msgid "Last updated: %s"
+msgstr "Останнє оновлення: %s"
+
+#: github/stats_ops.py:194
+msgid "Release Downloads"
+msgstr "Завантаження випусків"
+
+#: github/stats_ops.py:195
+#, python-format
+msgid "Total releases: %d"
+msgstr "Усього випусків: %d"
+
+#: github/stats_ops.py:196
+#, python-format
+msgid "Total downloads across all releases: %d"
+msgstr "Усього завантажень усіх випусків: %d"
+
+#: github/stats_ops.py:203
+#, python-format
+msgid "Latest release: %s (%s) — %d downloads"
+msgstr "Останній випуск: %s (%s) — завантажень: %d"
+
+#: github/stats_ops.py:207
+msgid "All Releases (Newest to Oldest)"
+msgstr "Усі випуски (від найновішого до найстарішого)"
+
+#: github/stats_ops.py:213
+#, python-format
+msgid "- %s [%s]: %d downloads"
+msgstr "- %s [%s] — завантажень: %d"
+
+#: github/stats_ops.py:218
+#, python-format
+msgid "  • %s: %d downloads"
+msgstr "  • %s — завантажень: %d"
+
+#: github/stats_ops.py:222
+msgid "No published releases found in this repository."
+msgstr "У цьому репозиторії не знайдено опублікованих випусків."
+
+#: github/stats_ops.py:225
+msgid "Last 14 Days Traffic"
+msgstr "Відвідуваність за останні 14 днів"
+
+#: github/stats_ops.py:228
+#, python-format
+msgid "Views: %d total (%d unique visitors)"
+msgstr "Переглядів: %d (унікальних відвідувачів: %d)"
+
+#: github/stats_ops.py:232
+#, python-format
+msgid "Clones: %d total (%d unique cloners)"
+msgstr "Клонувань: %d (унікальних користувачів: %d)"
+
+#: github/stats_ops.py:237
+msgid "Top referrers:"
+msgstr "Основні джерела переходів:"
+
+#: github/stats_ops.py:240
+#, python-format
+msgid "  • %s: %d views (%d unique)"
+msgstr "  • %s — переглядів: %d (унікальних: %d)"
+
+#: github/stats_ops.py:244
+msgid "Traffic statistics are only available for repositories where you have push access."
+msgstr "Статистика відвідуваності доступна лише для репозиторіїв, у яких ви маєте дозвіл на надсилання змін (push)."
+
+#: github/stats_ops.py:247
+msgid "Language Breakdown"
+msgstr "Розподіл за мовами програмування"
+
+#: github/stats_ops.py:253
+msgid "No language data available."
+msgstr "Немає даних про мови."
+
+#: github/stats_ops.py:264
+#, python-format
+msgid "Repository statistics — %s"
+msgstr "Статистика репозиторію — %s"
+
+#: github/stats_ops.py:278 github/stats_ops.py:314
+msgid "Loading repository statistics…"
+msgstr "Завантаження статистики репозиторію…"
+
+#: github/stats_ops.py:281
+msgid "Repository statistics"
+msgstr "Статистика репозиторію"
+
+#: github/stats_ops.py:285
+msgid "C&opy statistics"
+msgstr "&Копіювати статистику"
+
+#: github/stats_ops.py:290
+msgid "&Refresh"
+msgstr "&Оновити"
+
+#: github/stats_ops.py:339
+msgid "Repository statistics loaded."
+msgstr "Статистику репозиторію завантажено."
+
+#: github/stats_ops.py:346
+#, python-format
+msgid "Could not load repository statistics: %s"
+msgstr "Не вдалося завантажити статистику репозиторію: %s"
+
+#: github/stats_ops.py:357
+msgid "Repository statistics copied to clipboard."
+msgstr "Статистику репозиторію скопійовано в буфер обміну."
+
+#: github/stats_ops.py:359
+msgid "Could not copy to clipboard."
+msgstr "Не вдалося скопіювати в буфер обміну."
+
+#: github/store_ops.py:254
+#, python-format
+msgid "Submit Add-on to NVDA Store — %s"
+msgstr "Надіслати додаток до магазину NVDA — %s"
+
+#: github/store_ops.py:254
+msgid "Submit Add-on to NVDA Store"
+msgstr "Надіслати додаток до магазину NVDA"
+
+#: github/store_ops.py:276
+msgid "&Download URL (.nvda-addon):"
+msgstr "&URL для завантаження (.nvda-addon):"
+
+#: github/store_ops.py:279
+msgid "Download URL (.nvda-addon)"
+msgstr "URL для завантаження (.nvda-addon)"
+
+#: github/store_ops.py:284
+msgid "&Source repository URL:"
+msgstr "&URL репозиторію вихідного коду:"
+
+#: github/store_ops.py:287
+msgid "Source repository URL"
+msgstr "URL репозиторію вихідного коду"
+
+#: github/store_ops.py:291
+msgid "&Publisher / Author:"
+msgstr "&Видавець / автор:"
+
+#: github/store_ops.py:294
+msgid "Publisher / Author"
+msgstr "Видавець / автор"
+
+#: github/store_ops.py:298
+msgid "&Channel:"
+msgstr "&Канал:"
+
+#: github/store_ops.py:303
+msgid "stable (recommended)"
+msgstr "стабільний (рекомендовано)"
+
+#: github/store_ops.py:304
+msgid "beta"
+msgstr "бета"
+
+#: github/store_ops.py:305
+msgid "dev"
+msgstr "розробницький"
+
+#: github/store_ops.py:308
+msgid "Channel"
+msgstr "Канал"
+
+#: github/store_ops.py:313
+msgid "&License name:"
+msgstr "&Назва ліцензії:"
+
+#: github/store_ops.py:316
+msgid "License name"
+msgstr "Назва ліцензії"
+
+#: github/store_ops.py:320
+msgid "&License URL:"
+msgstr "URL &ліцензії:"
+
+#: github/store_ops.py:323
+msgid "License URL"
+msgstr "URL ліцензії"
+
+#: github/store_ops.py:329
+msgid "&Submit in browser (recommended)"
+msgstr "Показати в &браузері (рекомендовано)"
+
+#: github/store_ops.py:334
+msgid "&Copy template"
+msgstr "&Копіювати шаблон"
+
+#: github/store_ops.py:413 github/store_ops.py:416
+msgid "Download URL must start with 'https://' and end with '.nvda-addon'."
+msgstr "URL для завантаження повинен починатися з «https://» і закінчуватися на «.nvda-addon»."
+
+#: github/store_ops.py:419
+msgid "Source URL must start with 'https://'."
+msgstr "URL вихідного коду повинен починатися з «https://»."
+
+#: github/store_ops.py:422
+msgid "Please enter a publisher name."
+msgstr "Введіть ім’я видавця."
+
+#: github/store_ops.py:425
+msgid "Please check required fields."
+msgstr "Перевірте обов’язкові поля."
+
+#: github/store_ops.py:465
+msgid "Submission form opened in browser with prefilled data."
+msgstr "Форму подання з попередньо заповненими даними відкрито в браузері."
+
+#: github/store_ops.py:483
+msgid "Form data copied to clipboard."
+msgstr "Дані форми скопійовано в буфер обміну."
+
+#: github/totp_ops.py:115 github/totp_ops.py:291 github/totp_ops.py:300
+#: github/totp_ops.py:322 github/totp_ops.py:333
+msgid "Authenticator"
+msgstr "Автентифікатор"
+
+#: github/totp_ops.py:134
+msgid ""
+"No two-factor authentication key is configured yet.\n"
+"Open GitHub security settings in your browser, start setting up an Authenticator app, click 'setup key', and paste the key below."
+msgstr ""
+"Ключ двофакторної автентифікації ще не налаштовано.\n"
+"Відкрийте налаштування безпеки GitHub у браузері, почніть налаштування програми-автентифікатора, натисніть «setup key» (ключ налаштування) і вставте ключ нижче."
+
+#: github/totp_ops.py:143
+msgid "&Open GitHub 2FA settings in browser"
+msgstr "&Відкрити налаштування 2FA GitHub у браузері"
+
+#: github/totp_ops.py:150
+msgid "&Setup key or otpauth link:"
+msgstr "&Ключ налаштування або посилання otpauth:"
+
+#: github/totp_ops.py:155
+msgid "Setup key or otpauth link"
+msgstr "Ключ налаштування або посилання otpauth"
+
+#: github/totp_ops.py:174
+msgid "Verification code:"
+msgstr "Код підтвердження:"
+
+#: github/totp_ops.py:189
+msgid "C&opy"
+msgstr "К&опіювати"
+
+#: github/totp_ops.py:195
+msgid "Auto-&send code to clipboard when refreshed"
+msgstr "Автоматично копіювати &код у буфер обміну після оновлення"
+
+#: github/totp_ops.py:201
+msgid "&Remove key…"
+msgstr "&Видалити ключ…"
+
+#: github/totp_ops.py:263
+msgid "The saved authenticator key could not be read. Please configure it again."
+msgstr "Не вдалося прочитати збережений ключ автентифікатора. Налаштуйте його повторно."
+
+#: github/totp_ops.py:270
+#, python-format
+msgid "Time remaining: %d seconds"
+msgstr "Залишилося часу: %d с"
+
+#: github/totp_ops.py:275
+msgid "New verification code copied to clipboard."
+msgstr "Новий код підтвердження скопійовано в буфер обміну."
+
+#: github/totp_ops.py:280
+msgid "GitHub 2FA settings opened in your browser."
+msgstr "Налаштування 2FA GitHub відкрито у вашому браузері."
+
+#: github/totp_ops.py:282
+msgid "Could not open the browser."
+msgstr "Не вдалося відкрити браузер."
+
+#: github/totp_ops.py:290
+msgid "Please enter a valid Base32 setup key or otpauth link."
+msgstr "Введіть дійсний ключ налаштування Base32 або посилання otpauth."
+
+#: github/totp_ops.py:299
+msgid "The authenticator key could not be saved securely."
+msgstr "Не вдалося безпечно зберегти ключ автентифікатора."
+
+#: github/totp_ops.py:308
+msgid "Authenticator configured. Verification code is ready."
+msgstr "Автентифікатор налаштовано. Код підтвердження готовий."
+
+#: github/totp_ops.py:315
+msgid "Verification code copied to clipboard."
+msgstr "Код підтвердження скопійовано в буфер обміну."
+
+#: github/totp_ops.py:317
+msgid "Could not copy verification code to clipboard."
+msgstr "Не вдалося скопіювати код підтвердження в буфер обміну."
+
+#: github/totp_ops.py:321
+msgid "Remove the saved authenticator key from this computer?"
+msgstr "Видалити збережений ключ автентифікатора з цього комп’ютера?"
+
+#: github/totp_ops.py:332
+msgid "The authenticator key could not be removed."
+msgstr "Не вдалося видалити ключ автентифікатора."
+
+#: github/totp_ops.py:339
+msgid "Authenticator key removed."
+msgstr "Ключ автентифікатора видалено."
+
+#: github/viewer.py:89
+#, python-format
+msgid "GitHub — %s (%s)"
+msgstr "GitHub — %s (%s)"
+
+#: github/viewer.py:103
+#, python-format
+msgid "Content of file: %s"
+msgstr "Вміст файлу: %s"
+
+#: github/viewer.py:121
+msgid "&Copy all content"
+msgstr "&Копіювати весь вміст"
+
+#: github/viewer.py:156
+msgid "All content copied to clipboard."
+msgstr "Увесь вміст скопійовано в буфер обміну."
+
+#: github/viewer.py:177
+#, python-format
+msgid "Edit File — %s (%s)"
+msgstr "Редагування файлу — %s (%s)"
+
+#: github/viewer.py:190
+#, python-format
+msgid "&File content (%s):"
+msgstr "&Вміст файлу (%s):"
+
+#: github/viewer.py:239
+msgid "Please enter a commit message."
+msgstr "Введіть повідомлення коміту."
